@@ -10,3 +10,4 @@ sim/drawer_insert/runs
 sim/drawer_insert/**/*.mp4
 sim/drawer_insert/**/*.pt
 docs/slides/media/
+docs/slides/
