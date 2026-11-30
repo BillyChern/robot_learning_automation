@@ -37,3 +37,4 @@ on the hand-inserted drawer (flush 1.0). Agents fresh; previous run's programs i
   Target 70% met; the orchestrator stopped ("target_met") and the pipeline exited. The evaluation was paused 00:45-02:22
   by the reset failures near the robot base (tipped drawer, righted by the reset agent).
 - 2026-11-24 03:09: cabinet guard stopped (run over); arm checked at rest.
+- 2026-11-30 10:47: demo loop stopped (SIGINT) during reset_0: the uncalibrated side camera made each placement read 1.1-2.4 cm off, and each re-place moved the drawer about 2 cm further toward the cabinet.
