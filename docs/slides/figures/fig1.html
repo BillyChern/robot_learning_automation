@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"></head><body>
+<svg width="1664" height="720" viewBox="0 0 1664 720" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker>
+</defs>
+
+<!-- stage labels -->
+<text class="st" x="20" y="38">(a) Collect</text>
+<text class="st" x="790" y="38">(b) Clean and fine-tune</text>
+<text class="st" x="560" y="424">(c) Evaluate and aggregate (DAgger)</text>
+<line x1="20" y1="382" x2="1644" y2="382" stroke="#999" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+<!-- observation photo -->
+<image href="bee_before.jpg" x="20" y="70" width="240" height="135" preserveAspectRatio="xMidYMid slice"/>
+<rect class="im" x="20" y="70" width="240" height="135"/>
+<text class="t" x="20" y="238"><tspan class="m">o</tspan><tspan baseline-shift="sub" font-size="17">t</tspan>: side + wrist RGB,</text>
+<text class="t" x="20" y="268">224 × 224, 15 Hz</text>
+<text class="t" x="20" y="302"><tspan class="m">q</tspan><tspan baseline-shift="sub" font-size="17">t</tspan> ∈ ℝ<tspan baseline-shift="super" font-size="17">6</tspan>, gripper <tspan class="m">g</tspan><tspan baseline-shift="sub" font-size="17">t</tspan></text>
+
+<!-- expert -->
+<rect class="exp" x="310" y="88" width="264" height="100" rx="6"/>
+<text class="tb" x="442" y="128" text-anchor="middle">Scripted expert <tspan class="m">π</tspan><tspan baseline-shift="sub" font-size="17">E</tspan></text>
+<text class="s" x="442" y="160" text-anchor="middle">agent-written program</text>
+<path class="ar" d="M260,138 L308,138"/>
+
+<!-- D0 -->
+<path class="dat" d="M610,98 v84 a60,16 0 0 0 120,0 v-84"/>
+<ellipse class="dat" cx="670" cy="98" rx="60" ry="16"/>
+<text class="tb m" x="670" y="150" text-anchor="middle">D<tspan baseline-shift="sub" font-size="17" font-style="normal">0</tspan></text>
+<text class="s" x="670" y="226" text-anchor="middle">289 demos</text>
+<text class="s" x="670" y="250" text-anchor="middle">95% successful</text>
+<path class="ar" d="M574,138 L608,138"/>
+
+<!-- data rules -->
+<rect class="neu" x="790" y="88" width="220" height="100" rx="6"/>
+<text class="tb" x="900" y="128" text-anchor="middle">Data rules</text>
+<text class="s" x="900" y="158" text-anchor="middle">one wrist solution,</text>
+<text class="s" x="900" y="180" text-anchor="middle">idle frames cut</text>
+<path class="ar" d="M730,138 L788,138"/>
+
+<!-- Dk -->
+<path class="dat" d="M1070,98 v84 a60,16 0 0 0 120,0 v-84"/>
+<ellipse class="dat" cx="1130" cy="98" rx="60" ry="16"/>
+<text class="tb m" x="1130" y="150" text-anchor="middle">D<tspan baseline-shift="sub" font-size="17">k</tspan></text>
+<path class="ar" d="M1010,138 L1068,138"/>
+
+<!-- policy -->
+<polygon class="pol" points="1260,70 1600,100 1600,176 1260,206"/>
+<text class="tb" x="1430" y="128" text-anchor="middle"><tspan class="m">π</tspan><tspan baseline-shift="sub" font-size="17" class="m">θ</tspan> : π0.5</text>
+<text class="s" x="1430" y="158" text-anchor="middle">VLM + flow-matching action expert</text>
+<path class="ar" d="M1190,138 L1258,138"/>
+<text class="s" x="1430" y="238" text-anchor="middle">full fine-tuning, 30k steps, lr 10⁻⁵,</text>
+<text class="s" x="1430" y="262" text-anchor="middle">initialised from the previous checkpoint</text>
+
+<!-- rollout -->
+<image href="bee_after.jpg" x="1310" y="450" width="240" height="135" preserveAspectRatio="xMidYMid slice"/>
+<rect class="im" x="1310" y="450" width="240" height="135"/>
+<path class="ar" d="M1430,290 L1430,448"/>
+<text class="t" x="1414" y="352" text-anchor="end"><tspan class="m">a</tspan><tspan baseline-shift="sub" font-size="17">t:t+H</tspan> : joint targets</text>
+<text class="s" x="1414" y="408" text-anchor="end">each chunk checked in a</text>
+<text class="s" x="1414" y="430" text-anchor="end">kinematic model first</text>
+<text class="s" x="1430" y="616" text-anchor="middle">policy rollout, 240 s limit</text>
+
+<!-- verdict -->
+<polygon class="chk" points="1100,517 1210,455 1320,517 1210,579" transform="translate(-140,0)"/>
+<text class="tb" x="1070" y="510" text-anchor="middle">Success?</text>
+<text class="s" x="1070" y="538" text-anchor="middle">geometry ∧ VLM</text>
+<path class="ar" d="M1310,517 L1182,517"/>
+<path class="ar" d="M1070,579 L1070,640"/>
+<text class="s" x="1082" y="614">yes</text>
+<text class="t" x="1070" y="672" text-anchor="middle">success rate over 20 rollouts</text>
+
+<!-- expert finishes -->
+<rect class="exp" x="610" y="467" width="300" height="100" rx="6"/>
+<text class="tb" x="760" y="507" text-anchor="middle"><tspan class="m">π</tspan><tspan baseline-shift="sub" font-size="17">E</tspan> finishes from <tspan class="m">s</tspan><tspan baseline-shift="sub" font-size="17">T</tspan></text>
+<text class="s" x="760" y="539" text-anchor="middle">expert takes over at the failure</text>
+<path class="ar" d="M960,517 L912,517"/>
+<text class="s" x="926" y="503">no</text>
+
+<!-- Dcorr -->
+<path class="dat" d="M420,477 v84 a60,16 0 0 0 120,0 v-84"/>
+<ellipse class="dat" cx="480" cy="477" rx="60" ry="16"/>
+<text class="tb m" x="480" y="529" text-anchor="middle">D<tspan baseline-shift="sub" font-size="17" font-style="normal">corr</tspan></text>
+<text class="s" x="480" y="606" text-anchor="middle">117 corrections</text>
+<path class="ar" d="M610,517 L542,517"/>
+
+<!-- aggregate arrow -->
+<path class="ar" d="M480,459 L480,320 L1130,320 L1130,202"/>
+<text class="t" x="560" y="308"><tspan class="m">D</tspan><tspan baseline-shift="sub" font-size="17" class="m">k+1</tspan> = <tspan class="m">D</tspan><tspan baseline-shift="sub" font-size="17" class="m">k</tspan> ∪ <tspan class="m">D</tspan><tspan baseline-shift="sub" font-size="17">corr</tspan></text>
+<text class="s" x="560" y="350">corrections of the current policy’s own failures</text>
+
+<!-- reset -->
+<rect class="exp" x="20" y="467" width="270" height="100" rx="6"/>
+<text class="tb" x="155" y="507" text-anchor="middle">Reset program <tspan class="m">π</tspan><tspan baseline-shift="sub" font-size="17">R</tspan></text>
+<text class="s" x="155" y="539" text-anchor="middle">runs before every episode</text>
+<path class="ar" d="M140,465 L140,322"/>
+
+<!-- legend -->
+<rect class="exp" x="20" y="664" width="26" height="20" rx="3"/><text class="s" x="54" y="681">written by agents</text>
+<rect class="dat" x="230" y="664" width="26" height="20" rx="3"/><text class="s" x="264" y="681">data</text>
+<rect class="pol" x="330" y="664" width="26" height="20" rx="3"/><text class="s" x="364" y="681">learned policy</text>
+<rect class="chk" x="520" y="664" width="26" height="20" rx="3"/><text class="s" x="554" y="681">independent check</text>
+</svg></body></html>
