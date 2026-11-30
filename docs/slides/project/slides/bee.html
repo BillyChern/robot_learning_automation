@@ -1,0 +1,30 @@
+<section id="bee" data-transition="fade">
+<p class="eyebrow">EXPERIMENT 1: IMITATION LEARNING WITH DAGGER</p>
+<h2>Pick and place with π0.5: 16 of 20 after 6.5 agent-run days</h2>
+<div class="row">
+<div class="col">
+<div class="vid"><img src="/_blob/9f2e4d700888abd1c028fb5bcd339f59" data-video="/_blob/d5561c5e76aa8f28eff63040974858b2" alt="The fine-tuned policy picks up the toy bee and drops it into the bowl" style="width:912px;height:513px"><p class="tag">10x</p></div>
+<p class="vcap">The trained policy: “pick up the toy bee and put it into the bowl”</p>
+</div>
+<div class="col grow">
+<div class="bars">
+<div class="barcol in" style="--i:0"><p class="val">0/32</p><div class="bar" style="height:4px"></div></div>
+<div class="barcol in" style="--i:1"><p class="val">0/41</p><div class="bar" style="height:4px"></div></div>
+<div class="barcol in" style="--i:2"><p class="val">34/70</p><div class="bar" style="height:196px"></div></div>
+<div class="barcol in" style="--i:3"><p class="val">7/60</p><div class="bar" style="height:48px"></div></div>
+<div class="barcol in" style="--i:4"><p class="val">16/20</p><div class="bar bar-hit" style="height:320px"></div></div>
+<div class="barcol in" style="--i:5"><p class="val">11/20</p><div class="bar" style="height:220px"></div></div>
+</div>
+<div class="barlabels">
+<p>LoRA</p>
+<p>Full tune</p>
+<p>Clean data</p>
+<p>Old fixes</p>
+<p>Own fixes</p>
+<p>More demos</p>
+</div>
+</div>
+</div>
+<p class="foot">Checkpoints in training order. 289 agent-collected demos, 267 rollouts, 117 DAgger corrections. Target 70%.</p>
+<aside>Experiment one is imitation learning. The task: pick up a toy bee and put it into a bowl, by fine-tuning pi zero point five. Agents wrote the scripted demo and reset programs, collected 289 demonstrations, trained, and ran every evaluation with DAgger corrections. The bars are checkpoints in order. LoRA gave zero. Full fine-tuning on cleaned data gave about half. Adding corrections recorded from an older policy hurt. A lower learning rate with corrections of the policy’s own failures reached 16 out of 20, above the 70 percent target, after six and a half days.</aside>
+</section>
