@@ -1,0 +1,21 @@
+{
+ "task": "handle-pull-side-v3",
+ "demos": 5,
+ "dagger_rounds": 2,
+ "corrections": 9,
+ "correction_transitions": 638,
+ "transitions": 1119,
+ "bc_only_success": 0.93,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 191.3,
+ "success_history": [
+  0.93,
+  0.94,
+  1.0
+ ],
+ "selected_round": 2
+}

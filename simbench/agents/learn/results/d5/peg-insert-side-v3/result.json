@@ -1,0 +1,20 @@
+{
+ "task": "peg-insert-side-v3",
+ "demos": 5,
+ "dagger_rounds": 1,
+ "corrections": 14,
+ "correction_transitions": 1514,
+ "transitions": 2078,
+ "bc_only_success": 0.7,
+ "final_success": 0.95,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 137.2,
+ "success_history": [
+  0.7,
+  0.95
+ ],
+ "selected_round": 1
+}

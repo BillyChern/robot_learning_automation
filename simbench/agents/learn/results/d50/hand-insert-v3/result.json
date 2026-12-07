@@ -1,0 +1,19 @@
+{
+ "task": "hand-insert-v3",
+ "demos": 50,
+ "dagger_rounds": 0,
+ "corrections": 0,
+ "correction_transitions": 0,
+ "transitions": 4388,
+ "bc_only_success": 0.99,
+ "final_success": 0.99,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 65.7,
+ "success_history": [
+  0.99
+ ],
+ "selected_round": 0
+}

@@ -1,0 +1,24 @@
+{
+ "task": "handle-press-side-v3",
+ "model": "qwen2.5-coder:14b",
+ "accepted": true,
+ "dev_success": 1.0,
+ "attempts": 2,
+ "best_rate": 1.0,
+ "tokens_in": 2925,
+ "tokens_out": 883,
+ "seconds": 105.6,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.3,
+   "error": ""
+  },
+  {
+   "attempt": 1,
+   "rate20": 1.0,
+   "error": "",
+   "rate200": 1.0
+  }
+ ]
+}

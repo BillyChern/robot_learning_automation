@@ -1,0 +1,21 @@
+{
+ "task": "push-wall-v3",
+ "demos": 5,
+ "dagger_rounds": 2,
+ "corrections": 15,
+ "correction_transitions": 1435,
+ "transitions": 1957,
+ "bc_only_success": 0.84,
+ "final_success": 0.98,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 208.6,
+ "success_history": [
+  0.84,
+  0.93,
+  0.98
+ ],
+ "selected_round": 2
+}

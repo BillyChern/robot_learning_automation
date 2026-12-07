@@ -1,0 +1,42 @@
+{
+ "task": "plate-slide-back-side-v3",
+ "model": "qwen2.5-coder:14b",
+ "accepted": false,
+ "attempts": 6,
+ "best_rate": 0.9,
+ "tokens_in": 14604,
+ "tokens_out": 2522,
+ "seconds": 309.7,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/c"
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n((r for part in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/"
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.9,
+   "error": ""
+  },
+  {
+   "attempt": 3,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 4,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 5,
+   "rate20": 0.0,
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "task": "shelf-place-v3",
+ "demos": 25,
+ "dagger_rounds": 1,
+ "corrections": 10,
+ "correction_transitions": 1092,
+ "transitions": 4316,
+ "bc_only_success": 0.91,
+ "final_success": 0.97,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 117.2,
+ "success_history": [
+  0.91,
+  0.97
+ ],
+ "selected_round": 1
+}

@@ -1,0 +1,42 @@
+{
+ "task": "button-press-topdown-wall-v3",
+ "model": "qwen2.5-coder:7b",
+ "accepted": false,
+ "attempts": 6,
+ "best_rate": 0.0,
+ "tokens_in": 13094,
+ "tokens_out": 3894,
+ "seconds": 106.0,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.0,
+   "error": "the file raised an error:\nrt in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11"
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/conc"
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.0,
+   "error": "the file raised an error:\nrt in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11"
+  },
+  {
+   "attempt": 3,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/conc"
+  },
+  {
+   "attempt": 4,
+   "rate20": 0.0,
+   "error": "the file raised an error:\nrt in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11"
+  },
+  {
+   "attempt": 5,
+   "rate20": 0.0,
+   "error": "the file raised an error:\nrt in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11"
+  }
+ ]
+}

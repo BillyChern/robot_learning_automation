@@ -1,0 +1,42 @@
+{
+ "task": "sweep-into-v3",
+ "model": "qwen2.5-coder:7b",
+ "accepted": false,
+ "attempts": 6,
+ "best_rate": 0.0,
+ "tokens_in": 17600,
+ "tokens_out": 7515,
+ "seconds": 204.7,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py\", line 620, in _chain_from_iterable_of_lists\n    f"
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py\", line 620, in _chain_from_iterable_of_lists\n    f"
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.0,
+   "error": "the file raised an error:\npart in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3."
+  },
+  {
+   "attempt": 3,
+   "rate20": 0.0,
+   "error": "the file raised an error:\npart in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3."
+  },
+  {
+   "attempt": 4,
+   "rate20": 0.0,
+   "error": "the file raised an error:\npart in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3."
+  },
+  {
+   "attempt": 5,
+   "rate20": 0.0,
+   "error": "the file raised an error:\npart in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3."
+  }
+ ]
+}

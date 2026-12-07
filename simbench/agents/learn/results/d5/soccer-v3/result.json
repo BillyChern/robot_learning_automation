@@ -1,0 +1,21 @@
+{
+ "task": "soccer-v3",
+ "demos": 5,
+ "dagger_rounds": 2,
+ "corrections": 11,
+ "correction_transitions": 1095,
+ "transitions": 1540,
+ "bc_only_success": 0.85,
+ "final_success": 0.99,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 188.4,
+ "success_history": [
+  0.85,
+  0.79,
+  0.99
+ ],
+ "selected_round": 2
+}

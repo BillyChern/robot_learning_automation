@@ -1,0 +1,20 @@
+{
+ "task": "push-back-v3",
+ "demos": 5,
+ "dagger_rounds": 1,
+ "corrections": 33,
+ "correction_transitions": 2218,
+ "transitions": 2687,
+ "bc_only_success": 0.51,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 141.3,
+ "success_history": [
+  0.51,
+  1.0
+ ],
+ "selected_round": 1
+}

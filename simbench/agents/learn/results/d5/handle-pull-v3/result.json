@@ -1,0 +1,20 @@
+{
+ "task": "handle-pull-v3",
+ "demos": 5,
+ "dagger_rounds": 1,
+ "corrections": 4,
+ "correction_transitions": 325,
+ "transitions": 828,
+ "bc_only_success": 0.88,
+ "final_success": 0.97,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 128.3,
+ "success_history": [
+  0.88,
+  0.97
+ ],
+ "selected_round": 1
+}

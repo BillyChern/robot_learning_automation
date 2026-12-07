@@ -12,6 +12,11 @@ All reported numbers are on 100 held-out placements per task (variations 1000 to
 | Imitation learning, 10 demonstrations + DAgger | 996/1000 | 4953/5000 |
 | RL from reward only (SAC) | 996/1000 | not run |
 
+Imitation learning against demonstrations per task (held-out, 5000 episodes): 5 demos 98.4%, 10 demos 99.1%, 25 demos 99.3%, 50 demos 99.7%, 100 demos 99.8%.
+
+Routing to an open-source model: Qwen2.5-Coder 14B (local, via Ollama) was tried first on every task in a plain feedback loop.
+Its experts were accepted by the harness on 6 of 50 tasks (595/600 held-out); the other 44 escalate to the Opus agent. The 7B model was accepted on 2.
+
 ## Layout
 
 - `bench/bench.py`: the fixed harness the agents use (success is the benchmark's flag; variations 0 to 199 only).
@@ -19,6 +24,7 @@ All reported numbers are on 100 held-out placements per task (variations 1000 to
 - `agents/<task>/`: `expert.py` written by an execute agent, its `report.json`, and `bench_log.jsonl` (every harness call it made).
 - `agents/learn/`: the learn agent's script (`learn.py`, `policy.py`, `RECIPE.txt`) and per-task results in `results/agent` (100 demonstrations) and `results/d10` (10 demonstrations, DAgger).
 - `agents/rl/`: the RL agent's SAC trainer, `report.json` and learning curves.
+- `meta/meta.py`: the open-model loop; `agents_open/<model>/<task>/` holds its experts and per-task logs.
 - `ref/`: held-out scoring (`bench.py` with held-out placements enabled, `score.py`, `score_all.py`), the reference policies wrapper (`refpol.py`), all score files, and `sim_fig.py` for the paper figure.
 - `paper_figures/`: the method figure (`paper_fig.py` generates the draw.io file; `method_overview.drawio` is editable).
 

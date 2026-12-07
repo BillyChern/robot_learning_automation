@@ -1,0 +1,42 @@
+{
+ "task": "push-wall-v3",
+ "model": "qwen2.5-coder:7b",
+ "accepted": false,
+ "attempts": 6,
+ "best_rate": 0.0,
+ "tokens_in": 21936,
+ "tokens_out": 4762,
+ "seconds": 137.4,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 3,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 4,
+   "rate20": 0.0,
+   "error": ""
+  },
+  {
+   "attempt": 5,
+   "rate20": 0.0,
+   "error": ""
+  }
+ ]
+}

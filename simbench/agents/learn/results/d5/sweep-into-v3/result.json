@@ -1,0 +1,20 @@
+{
+ "task": "sweep-into-v3",
+ "demos": 5,
+ "dagger_rounds": 1,
+ "corrections": 9,
+ "correction_transitions": 611,
+ "transitions": 917,
+ "bc_only_success": 0.87,
+ "final_success": 0.96,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 112.9,
+ "success_history": [
+  0.87,
+  0.96
+ ],
+ "selected_round": 1
+}

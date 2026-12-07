@@ -1,0 +1,20 @@
+{
+ "task": "pick-out-of-hole-v3",
+ "demos": 5,
+ "dagger_rounds": 1,
+ "corrections": 4,
+ "correction_transitions": 174,
+ "transitions": 620,
+ "bc_only_success": 0.94,
+ "final_success": 0.96,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 122.0,
+ "success_history": [
+  0.94,
+  0.96
+ ],
+ "selected_round": 1
+}

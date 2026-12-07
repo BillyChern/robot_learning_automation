@@ -1,0 +1,50 @@
+{"task": "assembly-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 96.16, "failed_variations": []}
+{"task": "basketball-v3", "spec": "policy:make", "n": 100, "successes": 97, "success_rate": 0.97, "mean_steps_success": 108.84536082474227, "failed_variations": [1040, 1058, 1080]}
+{"task": "bin-picking-v3", "spec": "policy:make", "n": 100, "successes": 99, "success_rate": 0.99, "mean_steps_success": 97.62626262626263, "failed_variations": [1097]}
+{"task": "box-close-v3", "spec": "policy:make", "n": 100, "successes": 97, "success_rate": 0.97, "mean_steps_success": 84.95876288659794, "failed_variations": [1035, 1071, 1089]}
+{"task": "button-press-topdown-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 62.5, "failed_variations": []}
+{"task": "button-press-topdown-wall-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 63.84, "failed_variations": []}
+{"task": "button-press-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 42.16, "failed_variations": []}
+{"task": "button-press-wall-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 49.16, "failed_variations": []}
+{"task": "coffee-button-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 27.78, "failed_variations": []}
+{"task": "coffee-pull-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 80.19, "failed_variations": []}
+{"task": "coffee-push-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 61.78, "failed_variations": []}
+{"task": "dial-turn-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 34.74, "failed_variations": []}
+{"task": "disassemble-v3", "spec": "policy:make", "n": 100, "successes": 97, "success_rate": 0.97, "mean_steps_success": 77.84536082474227, "failed_variations": [1014, 1061, 1067]}
+{"task": "door-close-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 51.67, "failed_variations": []}
+{"task": "door-lock-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 40.71, "failed_variations": []}
+{"task": "door-open-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 87.68, "failed_variations": []}
+{"task": "door-unlock-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 41.71, "failed_variations": []}
+{"task": "drawer-close-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 41.69, "failed_variations": []}
+{"task": "drawer-open-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 49.14, "failed_variations": []}
+{"task": "faucet-close-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 50.48, "failed_variations": []}
+{"task": "faucet-open-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 50.05, "failed_variations": []}
+{"task": "hammer-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 62.44, "failed_variations": []}
+{"task": "hand-insert-v3", "spec": "policy:make", "n": 100, "successes": 89, "success_rate": 0.89, "mean_steps_success": 65.41573033707866, "failed_variations": [1009, 1030, 1036, 1044, 1057, 1068, 1069, 1070, 1073, 1075, 1097]}
+{"task": "handle-press-side-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 26.95, "failed_variations": []}
+{"task": "handle-press-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 22.69, "failed_variations": []}
+{"task": "handle-pull-side-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 75.67, "failed_variations": []}
+{"task": "handle-pull-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 62.81, "failed_variations": []}
+{"task": "lever-pull-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 57.25, "failed_variations": []}
+{"task": "peg-insert-side-v3", "spec": "policy:make", "n": 100, "successes": 95, "success_rate": 0.95, "mean_steps_success": 93.27368421052631, "failed_variations": [1025, 1049, 1069, 1070, 1087]}
+{"task": "peg-unplug-side-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 63.06, "failed_variations": []}
+{"task": "pick-out-of-hole-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 66.37, "failed_variations": []}
+{"task": "pick-place-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 61.8, "failed_variations": []}
+{"task": "pick-place-wall-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 64.84, "failed_variations": []}
+{"task": "plate-slide-back-side-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 35.36, "failed_variations": []}
+{"task": "plate-slide-back-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 33.96, "failed_variations": []}
+{"task": "plate-slide-side-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 50.19, "failed_variations": []}
+{"task": "plate-slide-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 46.94, "failed_variations": []}
+{"task": "push-back-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 70.6, "failed_variations": []}
+{"task": "push-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 54.44, "failed_variations": []}
+{"task": "push-wall-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 82.53, "failed_variations": []}
+{"task": "reach-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 38.75, "failed_variations": []}
+{"task": "reach-wall-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 32.64, "failed_variations": []}
+{"task": "shelf-place-v3", "spec": "policy:make", "n": 100, "successes": 96, "success_rate": 0.96, "mean_steps_success": 111.10416666666667, "failed_variations": [1007, 1025, 1070, 1082]}
+{"task": "soccer-v3", "spec": "policy:make", "n": 100, "successes": 98, "success_rate": 0.98, "mean_steps_success": 66.33673469387755, "failed_variations": [1000, 1016]}
+{"task": "stick-pull-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 88.86, "failed_variations": []}
+{"task": "stick-push-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 60.32, "failed_variations": []}
+{"task": "sweep-into-v3", "spec": "policy:make", "n": 100, "successes": 98, "success_rate": 0.98, "mean_steps_success": 39.45918367346939, "failed_variations": [1029, 1035]}
+{"task": "sweep-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 94.4, "failed_variations": []}
+{"task": "window-close-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 60.94, "failed_variations": []}
+{"task": "window-open-v3", "spec": "policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 58.24, "failed_variations": []}

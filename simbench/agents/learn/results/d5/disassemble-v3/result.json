@@ -1,0 +1,22 @@
+{
+ "task": "disassemble-v3",
+ "demos": 5,
+ "dagger_rounds": 3,
+ "corrections": 19,
+ "correction_transitions": 1908,
+ "transitions": 2380,
+ "bc_only_success": 0.82,
+ "final_success": 0.98,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 211.7,
+ "success_history": [
+  0.82,
+  0.93,
+  0.94,
+  0.98
+ ],
+ "selected_round": 3
+}

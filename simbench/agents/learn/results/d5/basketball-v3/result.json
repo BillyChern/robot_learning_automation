@@ -1,0 +1,22 @@
+{
+ "task": "basketball-v3",
+ "demos": 5,
+ "dagger_rounds": 3,
+ "corrections": 97,
+ "correction_transitions": 6877,
+ "transitions": 7348,
+ "bc_only_success": 0.09,
+ "final_success": 0.95,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 265.8,
+ "success_history": [
+  0.09,
+  0.79,
+  0.91,
+  0.95
+ ],
+ "selected_round": 3
+}

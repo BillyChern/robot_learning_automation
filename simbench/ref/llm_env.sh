@@ -1,0 +1,1 @@
+export LD_LIBRARY_PATH=/data/sonic/simbench/venv_llm/lib/python3.11/site-packages/nvidia/cublas/lib:/data/sonic/simbench/venv_llm/lib/python3.11/site-packages/nvidia/cuda_nvrtc/lib:/data/sonic/simbench/venv_llm/lib/python3.11/site-packages/nvidia/cuda_runtime/lib:
