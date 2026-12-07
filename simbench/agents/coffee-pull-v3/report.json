@@ -1,0 +1,7 @@
+{
+ "task": "coffee-pull-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 77.99,
+ "summary": "Same grasp-and-carry controller as for pushing: align over the mug at a safe height, descend, close until the opening settles, then carry it low to the goal away from the machine. The lessons fixed during coffee-push (no descent until aligned, wait for the grip to settle) made it work at 100% on the first run."
+}

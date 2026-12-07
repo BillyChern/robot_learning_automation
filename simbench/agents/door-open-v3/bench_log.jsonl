@@ -1,0 +1,2 @@
+{"t": 1796624392.7084346, "task": "door-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 114.585, "failed_variations": []}
+{"t": 1796624479.607797, "task": "door-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 87.09, "failed_variations": []}

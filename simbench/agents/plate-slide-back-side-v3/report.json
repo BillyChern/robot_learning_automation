@@ -1,0 +1,7 @@
+{
+ "task": "plate-slide-back-side-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 35.22,
+ "summary": "Same friction-drag strategy as plate-slide-back: approach low, press the closed gripper on the near (+x) part of the plate and drag it toward the goal, re-approaching if the hand slips off. The fix carried over from plate-slide-back was the approach height and contact offset that keep the hand clear of the cabinet lip and plate edge."
+}

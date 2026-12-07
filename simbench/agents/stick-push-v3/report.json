@@ -1,0 +1,7 @@
+{
+ "task": "stick-push-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 60.7,
+ "summary": "Grasp the stick slightly behind its center, lift it to 8 cm, then drive the hand so the stick tip runs along the thermos center line in +x until the thermos is within range of the goal. Success also requires the stick to stay grasped and lifted, so the gripper stays closed throughout. No variation failed; the main work was removing an extra line-up waypoint to cut steps from 75 to 61 (with a stiffer position gain)."
+}

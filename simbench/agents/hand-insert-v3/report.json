@@ -1,0 +1,7 @@
+{
+ "task": "hand-insert-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 62.88,
+ "summary": "Grasp the block (fingers close along y; hand obs sits ~4.5 cm above the fingertips, so descend to block z + 1.5 cm), lift to ~0.115 while carrying it over the goal xy using the measured hand-block offset, then lower it into the hole. The first versions never triggered the grasp (wrong height threshold) and later ones slid or dropped the block at the hole edge; fixed by tight xy alignment before closing, closed-loop placement of the block itself, a regrasp fallback if the block slips, and a PD term (previous-step velocity) to stop overshoot."
+}

@@ -1,0 +1,2 @@
+{"task": "soccer-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 65.8,
+ "summary": "Grasp the ball from above, carry it low to line it up with the goal center in x while approaching the mouth, then drive straight in along y. Pushing the free ball failed about a quarter of the time because it rolled off line after contact and success needs about 2 cm lateral accuracy (x error counts 3x), so the controller grasps and carries it instead."}

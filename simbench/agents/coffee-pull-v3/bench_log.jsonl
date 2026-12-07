@@ -1,0 +1,1 @@
+{"t": 1796625284.9602427, "task": "coffee-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 77.99, "failed_variations": []}

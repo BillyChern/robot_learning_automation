@@ -1,0 +1,2 @@
+{"task": "box-close-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 79.705,
+ "summary": "Descend with open fingers so the pads straddle the lid's handle bar (hand 0.11 above the lid origin), close until the finger opening stops changing, lift the lid just clear of the box walls and carry it straight to the goal. The main failure was lifting while the fingers were still closing (a fixed close timer), so the lid was never held; waiting for the opening to settle fixed it (20% -> 100%)."}

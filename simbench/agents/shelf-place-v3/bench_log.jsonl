@@ -1,0 +1,5 @@
+{"t": 1796625077.0667286, "task": "shelf-place-v3", "spec": "expert:make", "n": 60, "successes": 51, "success_rate": 0.85, "mean_steps_success": 149.0, "failed_variations": [2, 10, 17, 32, 35, 43, 47, 51, 59]}
+{"t": 1796625123.3801212, "task": "shelf-place-v3", "spec": "expert:make", "n": 60, "successes": 21, "success_rate": 0.35, "mean_steps_success": 221.38095238095238, "failed_variations": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 24, 27, 28, 29, 30, 34, 35, 36, 38, 39, 40, 41, 42, 43, 48, 50, 52, 56, 57, 59]}
+{"t": 1796625191.6092396, "task": "shelf-place-v3", "spec": "expert:make", "n": 60, "successes": 60, "success_rate": 1.0, "mean_steps_success": 107.7, "failed_variations": []}
+{"t": 1796625223.3180327, "task": "shelf-place-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 108.895, "failed_variations": []}
+{"t": 1796625250.3376675, "task": "shelf-place-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 98.655, "failed_variations": []}

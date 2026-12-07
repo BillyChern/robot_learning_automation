@@ -1,0 +1,7 @@
+{
+ "task": "shelf-place-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 98.655,
+ "summary": "Grasp the block, lift it to shelf height while staying 15 cm in front of the shelf and aligned in x, then move it onto the shelf goal. The main failure was lifting before the fingers had finished closing (about 15 steps), so the block slipped and fell; the grasp phase now waits until the finger opening stops changing, plus a damped P controller with a locked hold position during grasp."
+}

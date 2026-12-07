@@ -1,0 +1,7 @@
+{
+ "task": "coffee-push-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 61.475,
+ "summary": "Align over the mug at a safe height, descend with open fingers (they close along y, avoiding the handle), close, then carry the mug low to the goal under the machine. First failure was descending while still offset so a claw hit the mug rim and tipped it, fixed by holding height until xy is aligned; second was carrying before the fingers finished closing, fixed by waiting until the gripper opening stops changing."
+}

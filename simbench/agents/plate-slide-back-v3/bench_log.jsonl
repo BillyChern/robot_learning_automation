@@ -1,0 +1,4 @@
+{"t": 1796625069.6840615, "task": "plate-slide-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 71.165, "failed_variations": []}
+{"t": 1796625090.0180933, "task": "plate-slide-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 63.865, "failed_variations": []}
+{"t": 1796625236.869198, "task": "plate-slide-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 65.125, "failed_variations": []}
+{"t": 1796625290.8168135, "task": "plate-slide-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 34.07, "failed_variations": []}

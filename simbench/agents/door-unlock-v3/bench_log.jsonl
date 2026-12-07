@@ -1,0 +1,2 @@
+{"t": 1796625752.0109117, "task": "door-unlock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.505, "failed_variations": []}
+{"t": 1796625768.0635562, "task": "door-unlock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 43.015, "failed_variations": []}

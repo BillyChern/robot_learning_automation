@@ -1,0 +1,5 @@
+{"t": 1796625448.1006694, "task": "stick-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 75.445, "failed_variations": []}
+{"t": 1796625462.0911365, "task": "stick-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 69.68, "failed_variations": []}
+{"t": 1796625479.0176396, "task": "stick-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 65.04, "failed_variations": []}
+{"t": 1796625644.4818413, "task": "stick-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 60.675, "failed_variations": []}
+{"t": 1796625720.0354316, "task": "stick-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 60.675, "failed_variations": []}

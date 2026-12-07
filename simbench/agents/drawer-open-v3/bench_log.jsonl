@@ -1,0 +1,3 @@
+{"t": 1796624359.0728948, "task": "drawer-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 68.465, "failed_variations": []}
+{"t": 1796624379.1520634, "task": "drawer-open-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.105, "failed_variations": []}
+{"t": 1796624394.1952019, "task": "drawer-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.105, "failed_variations": []}

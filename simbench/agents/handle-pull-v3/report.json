@@ -1,0 +1,7 @@
+{
+ "task": "handle-pull-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 62.225,
+ "summary": "Hover over the right end of the red grip (the handleRight point, 5 cm off the lever arm), descend with open fingers so they straddle the grip, close, then lift slowly (0.4 of max speed) while tracking the handle, regrasping if the grip slips. Two failures had to be fixed: descending at the grip centre lands a finger on the lever arm and pushes the handle down, and lifting at full speed slips out of the grasp because the slide joint is heavily damped."
+}

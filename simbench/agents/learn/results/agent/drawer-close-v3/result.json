@@ -1,0 +1,19 @@
+{
+ "task": "drawer-close-v3",
+ "demos": 100,
+ "dagger_rounds": 0,
+ "corrections": 0,
+ "correction_transitions": 0,
+ "transitions": 6281,
+ "bc_only_success": 1.0,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 89.6,
+ "success_history": [
+  1.0
+ ],
+ "selected_round": 0
+}

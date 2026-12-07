@@ -1,0 +1,2 @@
+{"task": "button-press-topdown-wall-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 63.055,
+ "summary": "Move toward the button while rising to just above its top (which clears the wall), then once within 2 cm in xy drive straight down with fingers closed while servoing xy. Worked first try; only tuning was a higher gain and earlier descent to cut steps."}

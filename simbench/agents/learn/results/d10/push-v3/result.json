@@ -1,0 +1,20 @@
+{
+ "task": "push-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 3,
+ "correction_transitions": 225,
+ "transitions": 989,
+ "bc_only_success": 0.88,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 113.1,
+ "success_history": [
+  0.88,
+  1.0
+ ],
+ "selected_round": 1
+}

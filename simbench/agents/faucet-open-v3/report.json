@@ -1,0 +1,7 @@
+{
+ "task": "faucet-open-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 49.9,
+ "summary": "Recover the faucet axis from the goal (goal = axis + 0.175 m along +x) and the handle angle from the handle position, go to a point just behind the handle at radius 0.14 and handle height, then keep commanding a point ahead along the rotation tangent so the handle sweeps counter-clockwise. It worked first try; the remaining work was speed (direct low approach, higher gain)."
+}

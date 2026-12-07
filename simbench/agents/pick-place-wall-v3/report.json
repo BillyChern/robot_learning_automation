@@ -1,0 +1,7 @@
+{
+ "task": "pick-place-wall-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 64.14,
+ "summary": "Top-down grasp of the puck (hand 3 cm above it, close for 6 steps), then carry toward the goal keeping the hand at z >= 0.21 until it is past the wall, with forward motion held back until the hand is high enough, and finally lower to the goal. It was reliable from the start; the step count was cut by descending along a cone toward the puck and lifting and moving at the same time."
+}

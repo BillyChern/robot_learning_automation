@@ -1,0 +1,7 @@
+{
+ "task": "button-press-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 41.825,
+ "summary": "Close the gripper, move to the button's x and z while approaching to just in front of it, then drive straight along +y past the hole position to press it. Proportional control on the observed button tip and goal; no failures needed fixing, the first version reached 100%."
+}

@@ -1,0 +1,2 @@
+{"t": 1796625530.120983, "task": "pick-place-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 73.83, "failed_variations": []}
+{"t": 1796625554.4904988, "task": "pick-place-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 64.14, "failed_variations": []}

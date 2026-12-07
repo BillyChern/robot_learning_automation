@@ -1,0 +1,3 @@
+{"t": 1796625366.099355, "task": "pick-out-of-hole-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 84.245, "failed_variations": []}
+{"t": 1796625396.5488212, "task": "pick-out-of-hole-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 74.53, "failed_variations": []}
+{"t": 1796625421.6286044, "task": "pick-out-of-hole-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 66.095, "failed_variations": []}

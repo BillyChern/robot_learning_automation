@@ -1,0 +1,4 @@
+{"t": 1796625425.6299064, "task": "door-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 63.115, "failed_variations": []}
+{"t": 1796625443.2405336, "task": "door-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 51.3, "failed_variations": []}
+{"t": 1796625457.4521275, "task": "door-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 52.035, "failed_variations": []}
+{"t": 1796625782.1962168, "task": "door-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 51.3, "failed_variations": []}

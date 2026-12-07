@@ -1,0 +1,4 @@
+{"t": 1796625589.5417948, "task": "door-lock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 48.09, "failed_variations": []}
+{"t": 1796625613.612266, "task": "door-lock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 47.685, "failed_variations": []}
+{"t": 1796625653.2582324, "task": "door-lock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 43.77, "failed_variations": []}
+{"t": 1796625666.2352607, "task": "door-lock-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 40.765, "failed_variations": []}

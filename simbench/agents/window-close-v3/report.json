@@ -1,0 +1,2 @@
+{"task": "window-close-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 60.275,
+ "summary": "Closed-loop P-controller (gain 25, clipped) first moves the gripper to a point 4 cm on the +x side of the handle site at the handle's y and z, then pushes the handle in -x toward the goal x (aiming 8 cm past it) while holding y and z. No failures occurred on the first full run; the only change was raising the gain and loosening the phase-switch tolerance to cut mean steps from 65.6 to 60.3."}

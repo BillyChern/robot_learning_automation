@@ -1,0 +1,20 @@
+{
+ "task": "assembly-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 8,
+ "correction_transitions": 654,
+ "transitions": 1801,
+ "bc_only_success": 0.92,
+ "final_success": 0.98,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 135.4,
+ "success_history": [
+  0.92,
+  0.98
+ ],
+ "selected_round": 1
+}

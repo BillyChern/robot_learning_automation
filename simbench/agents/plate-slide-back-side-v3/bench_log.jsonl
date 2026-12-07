@@ -1,0 +1,3 @@
+{"t": 1796625117.7888062, "task": "plate-slide-back-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.7, "failed_variations": []}
+{"t": 1796625256.090161, "task": "plate-slide-back-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 47.2, "failed_variations": []}
+{"t": 1796625314.7000396, "task": "plate-slide-back-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 35.22, "failed_variations": []}

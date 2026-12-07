@@ -1,0 +1,2 @@
+{"task": "reach-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 32.395,
+ "summary": "Closed-loop proportional controller: action xyz = clip(10 * (goal - gripper), -1, 1) using obs[36:39] and obs[0:3], fingers idle. It reached 200/200 on the first harness run, so no failure needed fixing; the high gain keeps the motion near full speed until the last few centimetres."}

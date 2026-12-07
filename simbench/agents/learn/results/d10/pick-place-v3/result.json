@@ -1,0 +1,20 @@
+{
+ "task": "pick-place-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 8,
+ "correction_transitions": 336,
+ "transitions": 1239,
+ "bc_only_success": 0.87,
+ "final_success": 0.96,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 108.2,
+ "success_history": [
+  0.87,
+  0.96
+ ],
+ "selected_round": 1
+}

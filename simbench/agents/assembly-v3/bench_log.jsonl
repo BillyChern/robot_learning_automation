@@ -1,0 +1,3 @@
+{"t": 1796625782.4562674, "task": "assembly-v3", "spec": "expert:make", "n": 30, "successes": 30, "success_rate": 1.0, "mean_steps_success": 94.93333333333334, "failed_variations": []}
+{"t": 1796625792.4346385, "task": "assembly-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 95.79, "failed_variations": []}
+{"t": 1796625818.3634558, "task": "assembly-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 86.54, "failed_variations": []}

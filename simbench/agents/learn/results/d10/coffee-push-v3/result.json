@@ -1,0 +1,21 @@
+{
+ "task": "coffee-push-v3",
+ "demos": 10,
+ "dagger_rounds": 2,
+ "corrections": 3,
+ "correction_transitions": 233,
+ "transitions": 1270,
+ "bc_only_success": 0.89,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 158.9,
+ "success_history": [
+  0.89,
+  0.93,
+  1.0
+ ],
+ "selected_round": 2
+}

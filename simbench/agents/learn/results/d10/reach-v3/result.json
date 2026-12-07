@@ -1,0 +1,20 @@
+{
+ "task": "reach-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 17,
+ "correction_transitions": 764,
+ "transitions": 1349,
+ "bc_only_success": 0.72,
+ "final_success": 1.0,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 114.0,
+ "success_history": [
+  0.72,
+  1.0
+ ],
+ "selected_round": 1
+}

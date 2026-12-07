@@ -1,0 +1,7 @@
+{
+ "task": "handle-press-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 22.55,
+ "summary": "Move over the handle grip at a height just above it, then drive straight down to below the goal height with the fingers closed. It worked on the first try; the only tuning was a higher gain and descending as soon as the hand is within 2 cm in xy, to cut steps."
+}

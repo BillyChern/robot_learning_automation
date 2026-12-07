@@ -1,0 +1,7 @@
+{
+ "task": "handle-press-side-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 26.615,
+ "summary": "Move above the handle tip (4 cm over it), and once within 3 cm in xy push straight down to 5 cm below the goal height. Descending too early with a lower hover clipped the handle and dropped success to 94.5%, so the hover height stays at 4 cm."
+}

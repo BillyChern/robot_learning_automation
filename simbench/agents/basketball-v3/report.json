@@ -1,0 +1,2 @@
+{"task": "basketball-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 70.895,
+ "summary": "Grasp the ball low in the fingers (hand 2.5 cm above the ball center), lift it to about 0.2 m before moving sideways, carry it above the hoop (goal) and lower it into the rim, with PD hand control. Two failures had to be fixed: moving toward the hoop while low drove the arm under the rim (fixed by rising first), and grasping at the fingertips let the ball slip out while lifting (fixed by grasping lower)."}

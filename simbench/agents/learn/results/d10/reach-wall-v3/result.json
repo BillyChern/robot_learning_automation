@@ -1,0 +1,19 @@
+{
+ "task": "reach-wall-v3",
+ "demos": 10,
+ "dagger_rounds": 0,
+ "corrections": 0,
+ "correction_transitions": 0,
+ "transitions": 523,
+ "bc_only_success": 0.96,
+ "final_success": 0.96,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 50.0,
+ "success_history": [
+  0.96
+ ],
+ "selected_round": 0
+}

@@ -1,0 +1,1 @@
+{"t": 1796624337.6994257, "task": "reach-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 32.395, "failed_variations": []}

@@ -1,0 +1,10 @@
+{"task": "reach-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 27.66, "failed_variations": []}
+{"task": "push-v3", "spec": "rl_policy:make", "n": 100, "successes": 96, "success_rate": 0.96, "mean_steps_success": 51.385416666666664, "failed_variations": [1037, 1070, 1071, 1099]}
+{"task": "pick-place-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 45.57, "failed_variations": []}
+{"task": "door-open-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 71.34, "failed_variations": []}
+{"task": "drawer-open-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 39.63, "failed_variations": []}
+{"task": "drawer-close-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 20.08, "failed_variations": []}
+{"task": "button-press-topdown-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 59.78, "failed_variations": []}
+{"task": "peg-insert-side-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 50.11, "failed_variations": []}
+{"task": "window-open-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 52.44, "failed_variations": []}
+{"task": "window-close-v3", "spec": "rl_policy:make", "n": 100, "successes": 100, "success_rate": 1.0, "mean_steps_success": 50.26, "failed_variations": []}

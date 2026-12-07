@@ -1,0 +1,7 @@
+{
+ "task": "push-wall-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 81.3,
+ "summary": "Grasp the puck from above, lift it to about 0.21 m so it clears the 0.12 m wall, carry it over toward the goal and lower it near the goal. The first version stalled because the hand cannot go below about 0.046 m (workspace floor), so the grasp trigger had to fire at a height gap of 3 cm instead of 1 cm. Speed came from moving in y as soon as the puck is high enough and descending once past the wall."
+}

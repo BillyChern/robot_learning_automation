@@ -1,0 +1,9 @@
+{"t": 1796625170.1451955, "task": "hand-insert-v3", "spec": "expert:make", "n": 30, "successes": 0, "success_rate": 0.0, "mean_steps_success": null, "failed_variations": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]}
+{"t": 1796625271.0518126, "task": "hand-insert-v3", "spec": "expert:make", "n": 200, "successes": 193, "success_rate": 0.965, "mean_steps_success": 69.46632124352331, "failed_variations": [17, 36, 37, 57, 150, 165, 193]}
+{"t": 1796625332.4481397, "task": "hand-insert-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 85.24, "failed_variations": []}
+{"t": 1796625365.109074, "task": "hand-insert-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 79.28, "failed_variations": []}
+{"t": 1796625406.932184, "task": "hand-insert-v3", "spec": "expert_fast:make", "n": 200, "successes": 196, "success_rate": 0.98, "mean_steps_success": 62.33163265306123, "failed_variations": [7, 115, 124, 139]}
+{"t": 1796625453.922128, "task": "hand-insert-v3", "spec": "expert_fast:make", "n": 200, "successes": 196, "success_rate": 0.98, "mean_steps_success": 62.33163265306123, "failed_variations": [7, 115, 124, 139]}
+{"t": 1796625477.251403, "task": "hand-insert-v3", "spec": "expert_fast:make", "n": 200, "successes": 199, "success_rate": 0.995, "mean_steps_success": 74.88442211055276, "failed_variations": [79]}
+{"t": 1796625513.2059724, "task": "hand-insert-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.88, "failed_variations": []}
+{"t": 1796625530.809578, "task": "hand-insert-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.88, "failed_variations": []}

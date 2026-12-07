@@ -1,0 +1,8 @@
+{"t": 1796625292.5365188, "task": "sweep-into-v3", "spec": "expert:make", "n": 60, "successes": 60, "success_rate": 1.0, "mean_steps_success": 62.733333333333334, "failed_variations": []}
+{"t": 1796625319.9728274, "task": "sweep-into-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.68, "failed_variations": []}
+{"t": 1796625347.8621209, "task": "sweep-into-v3", "spec": "expert_push:make", "n": 60, "successes": 54, "success_rate": 0.9, "mean_steps_success": 41.592592592592595, "failed_variations": [2, 16, 19, 37, 45, 59]}
+{"t": 1796625385.3448615, "task": "sweep-into-v3", "spec": "expert_p2:make", "n": 60, "successes": 60, "success_rate": 1.0, "mean_steps_success": 40.86666666666667, "failed_variations": []}
+{"t": 1796625400.6363587, "task": "sweep-into-v3", "spec": "expert_p2:make", "n": 60, "successes": 45, "success_rate": 0.75, "mean_steps_success": 56.955555555555556, "failed_variations": [0, 1, 2, 3, 6, 12, 17, 19, 23, 26, 27, 28, 30, 44, 50]}
+{"t": 1796625421.486273, "task": "sweep-into-v3", "spec": "expert_p2:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 40.615, "failed_variations": []}
+{"t": 1796625441.194274, "task": "sweep-into-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 40.615, "failed_variations": []}
+{"t": 1796625618.501269, "task": "sweep-into-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 40.615, "failed_variations": []}

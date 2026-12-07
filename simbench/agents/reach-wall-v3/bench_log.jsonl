@@ -1,0 +1,3 @@
+{"t": 1796624919.6934013, "task": "reach-wall-v3", "spec": "expert:make", "n": 60, "successes": 60, "success_rate": 1.0, "mean_steps_success": 30.966666666666665, "failed_variations": []}
+{"t": 1796624943.7880712, "task": "reach-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 31.205, "failed_variations": []}
+{"t": 1796624964.7745767, "task": "reach-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 31.205, "failed_variations": []}

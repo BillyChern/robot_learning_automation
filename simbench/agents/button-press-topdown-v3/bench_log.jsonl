@@ -1,0 +1,3 @@
+{"t": 1796624339.615644, "task": "button-press-topdown-v3", "spec": "expert:make", "n": 40, "successes": 40, "success_rate": 1.0, "mean_steps_success": 68.9, "failed_variations": []}
+{"t": 1796624351.1946387, "task": "button-press-topdown-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 69.465, "failed_variations": []}
+{"t": 1796624399.3921316, "task": "button-press-topdown-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 61.885, "failed_variations": []}

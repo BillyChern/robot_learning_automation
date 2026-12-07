@@ -1,0 +1,5 @@
+{"t": 1796625023.5780742, "task": "peg-unplug-side-v3", "spec": "expert:make", "n": 200, "successes": 162, "success_rate": 0.81, "mean_steps_success": 84.96913580246914, "failed_variations": [8, 11, 19, 24, 29, 30, 47, 49, 56, 57, 61, 62, 68, 69, 83, 84, 88, 93, 95, 96, 99, 102, 106, 109, 114, 116, 122, 126, 132, 134, 136, 150, 164, 177, 180, 191, 194, 197]}
+{"t": 1796625051.9166396, "task": "peg-unplug-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 79.21, "failed_variations": []}
+{"t": 1796625151.8646052, "task": "peg-unplug-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 74.545, "failed_variations": []}
+{"t": 1796625619.999084, "task": "peg-unplug-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.575, "failed_variations": []}
+{"t": 1796625710.0843074, "task": "peg-unplug-side-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 62.575, "failed_variations": []}

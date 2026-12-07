@@ -1,0 +1,7 @@
+{
+ "task": "sweep-into-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 40.615,
+ "summary": "Move the closed gripper to a point just behind the block on the block-to-hole line, descend, and push toward the hole, recomputing the direction each step. A grasp-and-carry version also scored 100% but took 63 steps; adding lateral steering to the push made it worse (75-90%), so the plain push without lateral correction was kept."
+}

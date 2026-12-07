@@ -1,0 +1,7 @@
+{
+ "task": "plate-slide-back-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 34.07,
+ "summary": "The hand cannot reach behind the plate inside the cabinet (the cabinet lip blocks it), so the expert approaches low (z about 0.095), presses the closed gripper down on the near part of the plate and drags it out to the goal by friction. The main problem was the hand jamming against the cabinet and the fingertips catching the plate edge when approaching at z 0.085 with the contact point too deep; raising the approach height slightly and moving the contact point to 3.5 cm in front of the plate center fixed it and halved the step count."
+}

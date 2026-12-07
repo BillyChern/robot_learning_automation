@@ -1,0 +1,7 @@
+{
+ "task": "push-back-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 69.91,
+ "summary": "Grasp the block from above (descend only once centered over it), close, then drag it along the table straight to the goal at grasp height. The first version hovered 8 cm above the block before descending; descending in proportion to the remaining xy error cut about 5 steps. A re-reach fallback triggers if the block leaves the fingers."
+}

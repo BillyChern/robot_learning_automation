@@ -1,0 +1,4 @@
+{"t": 1796625548.0687432, "task": "stick-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 114.12, "failed_variations": []}
+{"t": 1796625564.5919092, "task": "stick-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 96.09, "failed_variations": []}
+{"t": 1796625587.406483, "task": "stick-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 95.725, "failed_variations": []}
+{"t": 1796625736.4867806, "task": "stick-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 95.725, "failed_variations": []}

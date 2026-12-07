@@ -1,0 +1,4 @@
+{"t": 1796625168.407575, "task": "disassemble-v3", "spec": "expert:make", "n": 200, "successes": 196, "success_rate": 0.98, "mean_steps_success": 87.66836734693878, "failed_variations": [66, 89, 110, 195]}
+{"t": 1796625300.3636827, "task": "disassemble-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 89.6, "failed_variations": []}
+{"t": 1796625333.7603288, "task": "disassemble-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 76.745, "failed_variations": []}
+{"t": 1796625365.7850144, "task": "disassemble-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 75.71, "failed_variations": []}

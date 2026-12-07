@@ -1,0 +1,7 @@
+{
+ "task": "stick-pull-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 95.7,
+ "summary": "Grasp the stick behind its center, lift it to handle height, line the stick tip (computed from the stick quaternion) up in front of the thermos handle loop, push it 4 cm through along +x, then drag the hand by the handle-to-goal offset. Success needs the handle within about 4 cm of the goal in xy because the goal sits 11 cm below the handle, so the drag aims straight at the goal. No variation failed; steps dropped from 114 to 96 with a stiffer gain and looser line-up waypoint."
+}

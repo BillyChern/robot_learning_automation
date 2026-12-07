@@ -1,0 +1,4 @@
+{"t": 1796624950.0302248, "task": "dial-turn-v3", "spec": "expert:make", "n": 30, "successes": 0, "success_rate": 0.0, "mean_steps_success": null, "failed_variations": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]}
+{"t": 1796625068.106951, "task": "dial-turn-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 56.135, "failed_variations": []}
+{"t": 1796625086.8951643, "task": "dial-turn-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 35.49, "failed_variations": []}
+{"t": 1796625108.6074464, "task": "dial-turn-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 35.255, "failed_variations": []}

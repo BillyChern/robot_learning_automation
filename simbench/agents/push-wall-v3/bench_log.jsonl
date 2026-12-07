@@ -1,0 +1,4 @@
+{"t": 1796624936.9543512, "task": "push-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 106.46, "failed_variations": []}
+{"t": 1796624973.0096335, "task": "push-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 88.915, "failed_variations": []}
+{"t": 1796625605.2922318, "task": "push-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 81.345, "failed_variations": []}
+{"t": 1796625698.7800298, "task": "push-wall-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 81.345, "failed_variations": []}

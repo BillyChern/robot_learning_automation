@@ -1,0 +1,9 @@
+{"t": 1796625005.1438286, "task": "faucet-open-v3", "spec": "expert:make", "n": 30, "successes": 30, "success_rate": 1.0, "mean_steps_success": 64.53333333333333, "failed_variations": []}
+{"t": 1796625023.1525476, "task": "faucet-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 64.62, "failed_variations": []}
+{"t": 1796625081.94002, "task": "faucet-open-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.9, "failed_variations": []}
+{"t": 1796625124.745682, "task": "faucet-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.9, "failed_variations": []}
+{"t": 1796625709.274119, "task": "faucet-open-v3", "spec": "expert_pd:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 51.275, "failed_variations": []}
+{"t": 1796625729.7674296, "task": "faucet-open-v3", "spec": "expert_r:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 53.95, "failed_variations": []}
+{"t": 1796625738.0376341, "task": "faucet-open-v3", "spec": "expert_r:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 50.635, "failed_variations": []}
+{"t": 1796625744.9716756, "task": "faucet-open-v3", "spec": "expert_r:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.585, "failed_variations": []}
+{"t": 1796625766.2784271, "task": "faucet-open-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 49.9, "failed_variations": []}

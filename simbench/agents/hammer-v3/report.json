@@ -1,0 +1,7 @@
+{
+ "task": "hammer-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 63.065,
+ "summary": "Grasp the handle at its centre (hand at the 0.05 m floor), lift it, place the hammer so its +y striking face (origin + [0.16, 0.072, 0]) sits 6 cm in front of the nail head, then drive along +y past the nail; all targets are for the hammer and converted to hand targets via the measured hand-hammer offset. No failures appeared; the main tuning was a PD term and looser stage thresholds to cut steps from 73 to 63."
+}

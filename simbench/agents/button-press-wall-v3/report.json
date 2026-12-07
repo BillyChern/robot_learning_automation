@@ -1,0 +1,7 @@
+{
+ "task": "button-press-wall-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 49.085,
+ "summary": "Stay above the wall top (z 0.20) aligned with the button x until past the wall's back face, drop to button height between wall and button, then push along +y. The main design point was avoiding the fixed wall (x 0 to 0.2, y 0.61) by going over it; lowering the clearance height from 0.22 to 0.20 cut steps with no loss."
+}

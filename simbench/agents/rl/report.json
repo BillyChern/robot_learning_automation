@@ -1,0 +1,56 @@
+{
+ "algorithm": "SAC (one independent actor/twin-critic per task, 3x256 MLPs with LayerNorm, auto-tuned entropy, UTD 0.25-0.75, 4-8 parallel envs per task, 250-step training episodes, deterministic tanh(mean) policy at evaluation)",
+ "per_task": {
+  "reach-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 257522,
+   "mean_steps_success": 27.46
+  },
+  "push-v3": {
+   "dev_success_rate": 0.985,
+   "env_steps": 2870413,
+   "mean_steps_success": 48.2994923857868
+  },
+  "pick-place-v3": {
+   "dev_success_rate": 0.99,
+   "env_steps": 1342064,
+   "mean_steps_success": 44.994949494949495
+  },
+  "door-open-v3": {
+   "dev_success_rate": 0.995,
+   "env_steps": 565960,
+   "mean_steps_success": 70.60301507537689
+  },
+  "drawer-open-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 672812,
+   "mean_steps_success": 39.655
+  },
+  "drawer-close-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 254095,
+   "mean_steps_success": 20.09
+  },
+  "button-press-topdown-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 306292,
+   "mean_steps_success": 59.18
+  },
+  "peg-insert-side-v3": {
+   "dev_success_rate": 0.995,
+   "env_steps": 453316,
+   "mean_steps_success": 47.949748743718594
+  },
+  "window-open-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 257130,
+   "mean_steps_success": 51.23
+  },
+  "window-close-v3": {
+   "dev_success_rate": 1.0,
+   "env_steps": 257093,
+   "mean_steps_success": 49.675
+  }
+ },
+ "summary": "I trained one SAC agent per task, batched over tasks on the GPU with CUDA graphs and CPU env workers, using the harness reward unchanged for 8 tasks and selecting checkpoints by periodic deterministic evals on 25 dev variations (tasks stop after 4 consecutive perfect evals). Pick-place made no progress in its first 114k steps (return about 10 per episode), so I restarted it with observation-based shaping (reach term 1-tanh(10*|gripper-puck|) plus a lift bonus while the gripper is at the puck), after which it reached 0.96-1.0 by 500k steps. Drawer-open sat at 0% for 330k steps in a hover-at-the-handle optimum, so I restarted it with a bonus proportional to handle displacement toward the open position (from the observation), and it hit 100% at 100k steps. Push oscillated between 0.56 and 0.92, so I ran a second push run with goal-progress shaping in parallel and picked the final push checkpoint among saved eval snapshots of both runs on 100 dev variations; the unshaped run at 1.3M steps won. Env step counts include every run and all evaluation episodes on that task (abandoned runs included), and all tasks stayed under 3M."
+}

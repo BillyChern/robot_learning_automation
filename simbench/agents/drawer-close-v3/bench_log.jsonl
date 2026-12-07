@@ -1,0 +1,2 @@
+{"t": 1796624355.6626496, "task": "drawer-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 48.615, "failed_variations": []}
+{"t": 1796624377.9612222, "task": "drawer-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 41.6, "failed_variations": []}

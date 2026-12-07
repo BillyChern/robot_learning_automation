@@ -1,0 +1,2 @@
+{"t": 1796624364.690117, "task": "pick-place-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 59.27, "failed_variations": []}
+{"t": 1796624393.051312, "task": "pick-place-v3", "spec": "expert_fast:make", "n": 200, "successes": 187, "success_rate": 0.935, "mean_steps_success": 58.48663101604278, "failed_variations": [17, 33, 42, 59, 60, 68, 71, 114, 137, 142, 154, 178, 190]}

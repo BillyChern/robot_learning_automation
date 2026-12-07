@@ -1,0 +1,2 @@
+{"task": "window-open-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 56.945,
+ "summary": "Closed-loop proportional controller: drive the gripper (fingers closed) to just left of the observed handle point at handle height, then push in +x toward goal x + 0.05 while holding the handle's y and z. No failures occurred on the first full run (200/200); the only change after that was raising the gain and loosening the reach threshold to speed it up from 62 to 57 mean steps."}

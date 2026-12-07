@@ -1,0 +1,7 @@
+{
+ "task": "pick-out-of-hole-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 66.095,
+ "summary": "Descend open over the puck along a cone-shaped path, close the gripper, lift straight up until the puck clears the hole, then carry it to the goal with the hand-to-puck offset compensated. The main issue was that the TCP cannot go below about z=0.042 (puck center is at 0.02), so the original 'reach puck height' grasp trigger never fired; triggering the grasp at puck z + 0.03 fixed it. Later tuning shortened the closing wait and lift clearance for speed."
+}

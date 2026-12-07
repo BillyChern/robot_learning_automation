@@ -1,0 +1,2 @@
+{"task": "disassemble-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 75.71,
+ "summary": "Use the goal xy as the peg axis and the observed handle point to get the handle direction, descend over the handle with open fingers, close, and lift straight up until the handle clears the goal height. The main failure was handles pointing along y (about 2% of variations): the fingers close along y, so they landed on the handle bar lengthwise; the fix first pushes the handle round the peg with closed fingers (arc pursuit) until it points mostly along x, then grasps."}

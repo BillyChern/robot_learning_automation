@@ -1,0 +1,3 @@
+{"t": 1796625618.5657618, "task": "hammer-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 72.795, "failed_variations": []}
+{"t": 1796625635.8010018, "task": "hammer-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 63.065, "failed_variations": []}
+{"t": 1796625650.5363564, "task": "hammer-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 63.065, "failed_variations": []}

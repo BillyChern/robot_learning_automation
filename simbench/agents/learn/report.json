@@ -1,0 +1,195 @@
+{
+ "recipe": "Data: up to 100 expert demos on variations 0-99 (only harness successes kept), with Gaussian noise (sd 0, 0.1, 0.2, 0.3 cycled) added to the executed xyz action while the clean expert action is the label, plus 20 expert steps past the success step, so the data covers recoveries and the success boundary. Model: an ensemble of five 3x512 ReLU MLPs (outputs averaged, deterministic) on 39 normalized features: current hand, fingers, both objects, goal and all pairwise offsets between hand, objects and goal; the previous frame in the observation is left out because with it the network copied its own velocity and stalled short of the goal (reach 95% with it, 100% without). Training: from scratch every round on all aggregated data, MSE, AdamW 1e-3 with cosine decay, 20k steps of batch 256 per member. DAgger runs while the 100-episode eval on variations 100-199 is under 95%, up to 5 rounds of 50 policy rollouts on variations 0-99: the policy hands over to a freshly reset expert when stuck (no hand or object progress over a window longer than any expert pause) or past 1.5x the 95th-percentile demo length, up to 10 failed take-overs per round are retried with the hand-over at half that step, and only take-overs the harness scores as success are added; the best-evaluated round is kept. With all 100 demos BC alone met the target on all ten tasks, so DAgger was exercised with only 10 demos, where it took pick-place from 87% to 100% and peg-insert-side from 78% to 100%.",
+ "per_task": {
+  "button-press-topdown-v3": {
+   "task": "button-press-topdown-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 8529,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 84.8,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "door-open-v3": {
+   "task": "door-open-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 11271,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 87.2,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "drawer-close-v3": {
+   "task": "drawer-close-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 6281,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 89.6,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "drawer-open-v3": {
+   "task": "drawer-open-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 7148,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 81.4,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "peg-insert-side-v3": {
+   "task": "peg-insert-side-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 11578,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 83.7,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "pick-place-v3": {
+   "task": "pick-place-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 9379,
+   "bc_only_success": 0.98,
+   "final_success": 0.98,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 90.4,
+   "success_history": [
+    0.98
+   ],
+   "selected_round": 0
+  },
+  "push-v3": {
+   "task": "push-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 7896,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 92.5,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "reach-v3": {
+   "task": "reach-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 5647,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 95.2,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "window-close-v3": {
+   "task": "window-close-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 8378,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 76.5,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  },
+  "window-open-v3": {
+   "task": "window-open-v3",
+   "demos": 100,
+   "dagger_rounds": 0,
+   "corrections": 0,
+   "correction_transitions": 0,
+   "transitions": 8020,
+   "bc_only_success": 1.0,
+   "final_success": 1.0,
+   "eval_variations": [
+    100,
+    199
+   ],
+   "train_seconds": 75.4,
+   "success_history": [
+    1.0
+   ],
+   "selected_round": 0
+  }
+ }
+}

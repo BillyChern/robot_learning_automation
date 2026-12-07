@@ -1,0 +1,20 @@
+{
+ "task": "coffee-pull-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 12,
+ "correction_transitions": 919,
+ "transitions": 1958,
+ "bc_only_success": 0.92,
+ "final_success": 0.97,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 116.5,
+ "success_history": [
+  0.92,
+  0.97
+ ],
+ "selected_round": 1
+}

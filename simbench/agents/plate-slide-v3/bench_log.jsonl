@@ -1,0 +1,2 @@
+{"t": 1796625158.4232771, "task": "plate-slide-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 102.08, "failed_variations": []}
+{"t": 1796625188.4771616, "task": "plate-slide-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 46.86, "failed_variations": []}

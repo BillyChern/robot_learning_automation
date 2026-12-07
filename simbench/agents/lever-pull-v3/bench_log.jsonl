@@ -1,0 +1,3 @@
+{"t": 1796625458.7987075, "task": "lever-pull-v3", "spec": "expert:make", "n": 200, "successes": 195, "success_rate": 0.975, "mean_steps_success": 81.78461538461538, "failed_variations": [5, 44, 125, 147, 152]}
+{"t": 1796625483.1490617, "task": "lever-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 67.79, "failed_variations": []}
+{"t": 1796625494.4542873, "task": "lever-pull-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 59.14, "failed_variations": []}

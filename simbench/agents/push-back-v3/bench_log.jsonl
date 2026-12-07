@@ -1,0 +1,3 @@
+{"t": 1796624991.6761372, "task": "push-back-v3", "spec": "expert:make", "n": 60, "successes": 60, "success_rate": 1.0, "mean_steps_success": 74.8, "failed_variations": []}
+{"t": 1796625016.441719, "task": "push-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 75.0, "failed_variations": []}
+{"t": 1796625041.9934175, "task": "push-back-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 69.91, "failed_variations": []}

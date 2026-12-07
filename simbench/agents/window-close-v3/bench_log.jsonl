@@ -1,0 +1,2 @@
+{"t": 1796624369.282366, "task": "window-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 65.56, "failed_variations": []}
+{"t": 1796624391.0644627, "task": "window-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 60.275, "failed_variations": []}

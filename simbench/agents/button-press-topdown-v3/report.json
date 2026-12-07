@@ -1,0 +1,2 @@
+{"task": "button-press-topdown-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 61.885,
+ "summary": "Closed-loop P-controller with the gripper closed: rise to 3 cm above the button top while moving over it in xy, then drive straight down below the goal height while holding xy on the button. The first version already hit 100%; when tuning for speed, a hover height under 3 cm made the fingers catch the button housing and fail about 25% of episodes, so hover was kept at 3 cm with gain 25 and 1.5 cm xy tolerance."}

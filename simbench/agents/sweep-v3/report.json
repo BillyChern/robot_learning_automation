@@ -1,0 +1,7 @@
+{
+ "task": "sweep-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 90.165,
+ "summary": "Grasp the block (its observed position is the block bottom, so the grasp height adds 2 cm) and drag it along the table to the goal at the table edge. Pushing with the open gripper failed completely (the block passed between the fingers), and pushing with the closed gripper let the block rotate and drift sideways past the goal (82-97%), so grasp-and-drag was used."
+}

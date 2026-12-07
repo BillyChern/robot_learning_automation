@@ -1,0 +1,2 @@
+{"t": 1796624925.0674381, "task": "handle-press-v3", "spec": "expert:make", "n": 30, "successes": 30, "success_rate": 1.0, "mean_steps_success": 29.766666666666666, "failed_variations": []}
+{"t": 1796624949.3942068, "task": "handle-press-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 22.55, "failed_variations": []}

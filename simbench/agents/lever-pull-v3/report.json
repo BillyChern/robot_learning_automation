@@ -1,0 +1,7 @@
+{
+ "task": "lever-pull-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 59.14,
+ "summary": "Bring the top of the hand (a point about 5.5 cm ahead and 7 cm above the hand position) under the lever ball, then push it along the tangent of its arc about the hinge (hinge = goal - 0.2 z), blending the contact offset toward the front of the fingers as the lever nears vertical. Fixes: fingertips cannot push up so the hand body has to do it, and the approach waypoint must be clipped to the hand's y >= 0.40 workspace limit or it stalls."
+}

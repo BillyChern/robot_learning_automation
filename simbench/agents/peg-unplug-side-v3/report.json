@@ -1,0 +1,7 @@
+{
+ "task": "peg-unplug-side-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 62.6,
+ "summary": "Rise to a hover height 10 cm above the peg end, move over it, descend, close the gripper and pull along +x toward the goal. The main failure (19% of variations) was the gripper body knocking the plug out of place while traveling at the start height, fixed by climbing to the hover height before moving sideways."
+}

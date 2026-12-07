@@ -1,0 +1,20 @@
+{
+ "task": "box-close-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 18,
+ "correction_transitions": 1353,
+ "transitions": 2423,
+ "bc_only_success": 0.71,
+ "final_success": 0.99,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 133.6,
+ "success_history": [
+  0.71,
+  0.99
+ ],
+ "selected_round": 1
+}

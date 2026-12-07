@@ -1,0 +1,5 @@
+{"t": 1796625075.9582558, "task": "coffee-push-v3", "spec": "expert:make", "n": 30, "successes": 7, "success_rate": 0.23333333333333334, "mean_steps_success": 102.28571428571429, "failed_variations": [0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 21, 23, 24, 25, 26, 27, 28, 29]}
+{"t": 1796625127.6427798, "task": "coffee-push-v3", "spec": "expert:make", "n": 30, "successes": 30, "success_rate": 1.0, "mean_steps_success": 67.06666666666666, "failed_variations": []}
+{"t": 1796625161.3836374, "task": "coffee-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 66.325, "failed_variations": []}
+{"t": 1796625206.485663, "task": "coffee-push-v3", "spec": "expert:make", "n": 200, "successes": 198, "success_rate": 0.99, "mean_steps_success": 55.74747474747475, "failed_variations": [54, 152]}
+{"t": 1796625241.3676298, "task": "coffee-push-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 61.475, "failed_variations": []}

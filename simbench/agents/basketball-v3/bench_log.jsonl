@@ -1,0 +1,4 @@
+{"t": 1796625845.3099146, "task": "basketball-v3", "spec": "expert:make", "n": 30, "successes": 19, "success_rate": 0.6333333333333333, "mean_steps_success": 90.94736842105263, "failed_variations": [1, 2, 7, 8, 9, 12, 13, 18, 22, 26, 27]}
+{"t": 1796625860.851259, "task": "basketball-v3", "spec": "expert:make", "n": 200, "successes": 197, "success_rate": 0.985, "mean_steps_success": 86.22335025380711, "failed_variations": [61, 189, 197]}
+{"t": 1796625890.0396948, "task": "basketball-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 77.935, "failed_variations": []}
+{"t": 1796625930.4576418, "task": "basketball-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 70.895, "failed_variations": []}

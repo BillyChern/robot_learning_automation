@@ -1,0 +1,7 @@
+{
+ "task": "plate-slide-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 46.86,
+ "summary": "Move behind the plate on the side opposite the goal, lower the fingertips near the table, and push along the plate-to-goal line with the contact point recomputed every step from the plate position (re-approach if contact is lost). It worked at 100% from the start; the only fix was speed, where a small push lead (half-speed pushing) and a low gain made episodes take about 100 steps, so the push lead and gain were raised."
+}

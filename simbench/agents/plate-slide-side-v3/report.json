@@ -1,0 +1,7 @@
+{
+ "task": "plate-slide-side-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 55.255,
+ "summary": "Same closed-loop pusher as plate-slide: place the fingertips behind the plate (opposite the goal direction, here on the +x side), lower near the table and push along the plate-to-goal line, re-approaching if contact is lost. No failures needed fixing; tuning was only gain and push lead for fewer steps."
+}

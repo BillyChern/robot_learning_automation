@@ -1,0 +1,3 @@
+{"t": 1796625039.446374, "task": "faucet-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 63.76, "failed_variations": []}
+{"t": 1796625104.1948342, "task": "faucet-close-v3", "spec": "expert_fast:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 50.365, "failed_variations": []}
+{"t": 1796625144.8701909, "task": "faucet-close-v3", "spec": "expert:make", "n": 200, "successes": 200, "success_rate": 1.0, "mean_steps_success": 50.365, "failed_variations": []}

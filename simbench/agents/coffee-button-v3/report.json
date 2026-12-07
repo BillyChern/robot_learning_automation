@@ -1,0 +1,7 @@
+{
+ "task": "coffee-button-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 27.68,
+ "summary": "Close the gripper, line up with the button on the machine face (z 0.3) while approaching, then push along +y past the goal. Worked at 100% on the first version, reusing the button-press strategy."
+}

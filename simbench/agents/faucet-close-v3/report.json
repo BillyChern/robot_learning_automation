@@ -1,0 +1,7 @@
+{
+ "task": "faucet-close-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 50.365,
+ "summary": "Same controller as faucet-open with the rotation sign flipped: the faucet axis is the goal + 0.175 m along x, the handle angle comes from the handle position, and the gripper sweeps the handle clockwise from behind at radius 0.14. No failures to fix; tuning was only for fewer steps."
+}

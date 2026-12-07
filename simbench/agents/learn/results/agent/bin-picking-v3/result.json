@@ -1,0 +1,19 @@
+{
+ "task": "bin-picking-v3",
+ "demos": 100,
+ "dagger_rounds": 0,
+ "corrections": 0,
+ "correction_transitions": 0,
+ "transitions": 11869,
+ "bc_only_success": 0.99,
+ "final_success": 0.99,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 86.9,
+ "success_history": [
+  0.99
+ ],
+ "selected_round": 0
+}

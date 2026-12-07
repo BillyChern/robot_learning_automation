@@ -1,0 +1,7 @@
+{
+ "task": "handle-pull-side-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 75.95,
+ "summary": "The grip cylinder runs along y here, so the fingers straddle the lever arm instead (at the observed handle centre, 1 cm toward the box), close, and lift slowly while tracking the handle, regrasping on slip. The main failure was slipping off the thin arm at 0.4 lift speed (73%); lifting at 0.3 of max speed made it 100%."
+}

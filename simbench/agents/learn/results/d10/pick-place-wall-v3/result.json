@@ -1,0 +1,20 @@
+{
+ "task": "pick-place-wall-v3",
+ "demos": 10,
+ "dagger_rounds": 1,
+ "corrections": 9,
+ "correction_transitions": 1140,
+ "transitions": 1991,
+ "bc_only_success": 0.86,
+ "final_success": 0.99,
+ "eval_variations": [
+  100,
+  199
+ ],
+ "train_seconds": 107.6,
+ "success_history": [
+  0.86,
+  0.99
+ ],
+ "selected_round": 1
+}

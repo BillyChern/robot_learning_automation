@@ -1,0 +1,2 @@
+{"task": "door-close-v3", "dev_success_rate": 1.0, "dev_n": 200, "mean_steps_success": 51.3,
+ "summary": "Recover the hinge from the goal (closed handle position) by a fixed offset and the door angle from the observed handle, move in front of the open panel close to the hinge, then chase a point on the panel a fixed angle ahead so the hand sweeps the door shut. No failures appeared; the tuning was pushing near the hinge (r=0.12) to shorten the hand's arc and a higher gain, which cut mean steps from 63 to 51."}

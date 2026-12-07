@@ -1,0 +1,7 @@
+{
+ "task": "reach-wall-v3",
+ "dev_success_rate": 1.0,
+ "dev_n": 200,
+ "mean_steps_success": 31.205,
+ "summary": "Proportional control of the fingertip center (hand minus 4.5 cm in z) to the goal, keeping the hand above 0.21 m until it is past the wall in y. No failures; the only care needed was the hand-to-fingertip offset, since success is measured at the fingertips."
+}
