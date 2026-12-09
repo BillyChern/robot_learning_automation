@@ -73,6 +73,10 @@ def run_task(model, task, attempts, root, hints=None):
     ws = os.path.join(root, task); os.makedirs(ws, exist_ok=True)
     if os.path.exists(f"{ws}/result.json"):
         return json.load(open(f"{ws}/result.json"))
+    try:
+        os.close(os.open(f"{ws}/.lock", os.O_CREAT | os.O_EXCL))   # another worker of this run has the task
+    except FileExistsError:
+        return None
     first = (f"Task: {bench.TASKS[task]}\nSuccess is judged by the simulator. Observations at the start of three placements:\n{samples(task)}\n"
              + (f"Hint from a senior engineer: {hints[task]['hint']}\n" if hints else "") + "Write the controller.")
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": first}]
@@ -120,4 +124,6 @@ if __name__ == "__main__":
     hints = json.load(open(a.hints)) if a.hints else None
     for t in (a.tasks or list(bench.TASKS)):
         r = run_task(a.model, t, a.attempts, root, hints)
+        if r is None:
+            continue
         print(t, "ACCEPTED" if r["accepted"] else "escalate", r["best_rate"], r["attempts"], r["seconds"], flush=True)

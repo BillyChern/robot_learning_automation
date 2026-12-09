@@ -1,0 +1,29 @@
+{
+ "task": "door-lock-v3",
+ "model": "qwen2.5-coder:14b",
+ "accepted": true,
+ "dev_success": 0.955,
+ "attempts": 3,
+ "best_rate": 0.955,
+ "tokens_in": 5505,
+ "tokens_out": 1528,
+ "seconds": 153.2,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.0,
+   "error": "the file raised an error:\n in ex.map(_work, [(spec, task, c) for c in chunks]) for r in part), key=lambda r: r[\"variation\"])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/sonic/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/c"
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.8,
+   "error": ""
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.95,
+   "error": "",
+   "rate200": 0.955
+  }
+ ]
+}

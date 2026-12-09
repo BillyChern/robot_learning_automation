@@ -1,0 +1,19 @@
+{
+ "task": "button-press-topdown-v3",
+ "model": "qwen2.5-coder:14b",
+ "accepted": true,
+ "dev_success": 1.0,
+ "attempts": 1,
+ "best_rate": 1.0,
+ "tokens_in": 780,
+ "tokens_out": 538,
+ "seconds": 29.0,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 1.0,
+   "error": "",
+   "rate200": 1.0
+  }
+ ]
+}

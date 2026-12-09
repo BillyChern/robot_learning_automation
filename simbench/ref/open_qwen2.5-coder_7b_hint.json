@@ -1,0 +1,32 @@
+{
+ "button-press-topdown-v3": {
+  "successes": 100,
+  "steps": 146.62,
+  "attempts": 1
+ },
+ "button-press-topdown-wall-v3": {
+  "successes": 100,
+  "steps": 290.16,
+  "attempts": 1
+ },
+ "door-unlock-v3": {
+  "successes": 100,
+  "steps": 68.73,
+  "attempts": 2
+ },
+ "drawer-close-v3": {
+  "successes": 100,
+  "steps": 73.28,
+  "attempts": 1
+ },
+ "handle-press-v3": {
+  "successes": 100,
+  "steps": 36.65,
+  "attempts": 1
+ },
+ "reach-v3": {
+  "successes": 100,
+  "steps": 32.36,
+  "attempts": 1
+ }
+}

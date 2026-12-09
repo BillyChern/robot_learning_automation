@@ -1,0 +1,42 @@
+{
+ "task": "button-press-wall-v3",
+ "model": "qwen2.5-coder:14b",
+ "accepted": false,
+ "attempts": 6,
+ "best_rate": 0.6,
+ "tokens_in": 25042,
+ "tokens_out": 5942,
+ "seconds": 330.4,
+ "log": [
+  {
+   "attempt": 0,
+   "rate20": 0.6,
+   "error": ""
+  },
+  {
+   "attempt": 1,
+   "rate20": 0.6,
+   "error": ""
+  },
+  {
+   "attempt": 2,
+   "rate20": 0.6,
+   "error": ""
+  },
+  {
+   "attempt": 3,
+   "rate20": 0.6,
+   "error": ""
+  },
+  {
+   "attempt": 4,
+   "rate20": 0.6,
+   "error": ""
+  },
+  {
+   "attempt": 5,
+   "rate20": 0.6,
+   "error": ""
+  }
+ ]
+}
