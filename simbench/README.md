@@ -24,7 +24,8 @@ Its experts were accepted by the harness on 6 of 50 tasks (595/600 held-out); th
 - `agents/<task>/`: `expert.py` written by an execute agent, its `report.json`, and `bench_log.jsonl` (every harness call it made).
 - `agents/learn/`: the learn agent's script (`learn.py`, `policy.py`, `RECIPE.txt`) and per-task results in `results/agent` (100 demonstrations) and `results/d10` (10 demonstrations, DAgger).
 - `agents/rl/`: the RL agent's SAC trainer, `report.json` and learning curves.
-- `meta/meta.py`: the open-model loop; `agents_open/<model>/<task>/` holds its experts and per-task logs.
+- `meta/hints.json`: routing decision and prose hint per task, written by an Opus meta-agent (hinted runs in progress).
+- `meta/meta.py`: the open-model loop (`--hints` adds the meta-agent's hint); `agents_open/<model>/<task>/` holds its experts and per-task logs.
 - `ref/`: held-out scoring (`bench.py` with held-out placements enabled, `score.py`, `score_all.py`), the reference policies wrapper (`refpol.py`), all score files, and `sim_fig.py` for the paper figure.
 - `paper_figures/`: the method figure (`paper_fig.py` generates the draw.io file; `method_overview.drawio` is editable).
 

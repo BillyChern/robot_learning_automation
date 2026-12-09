@@ -22,7 +22,7 @@ with `reset()` and `act(obs)` returning a numpy array of 4 floats. Use only nump
 
 
 def chat(model, messages, temperature):
-    body = {"model": model, "messages": messages, "stream": False, "options": {"temperature": temperature, "num_ctx": 16384, "num_predict": 2500}}
+    body = {"model": model, "messages": messages, "stream": False, "options": {"temperature": temperature, "num_ctx": 16384, "num_predict": 6000}}
     r = urllib.request.Request(HOST + "/api/chat", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     d = json.loads(urllib.request.urlopen(r, timeout=900).read())
     return d["message"]["content"], d.get("prompt_eval_count", 0), d.get("eval_count", 0)
@@ -69,12 +69,12 @@ def samples(task):
     return "\n".join(out)
 
 
-def run_task(model, task, attempts, root):
+def run_task(model, task, attempts, root, hints=None):
     ws = os.path.join(root, task); os.makedirs(ws, exist_ok=True)
     if os.path.exists(f"{ws}/result.json"):
         return json.load(open(f"{ws}/result.json"))
     first = (f"Task: {bench.TASKS[task]}\nSuccess is judged by the simulator. Observations at the start of three placements:\n{samples(task)}\n"
-             "Write the controller.")
+             + (f"Hint from a senior engineer: {hints[task]['hint']}\n" if hints else "") + "Write the controller.")
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": first}]
     best, log, tin, tout, t0 = (-1.0, None), [], 0, 0, time.time()
     res = {"task": task, "model": model, "accepted": False}
@@ -114,9 +114,10 @@ def run_task(model, task, attempts, root):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("--model", required=True); ap.add_argument("--tasks", nargs="*"); ap.add_argument("--attempts", type=int, default=6)
+    ap = argparse.ArgumentParser(); ap.add_argument("--model", required=True); ap.add_argument("--tasks", nargs="*"); ap.add_argument("--attempts", type=int, default=6); ap.add_argument("--hints")
     a = ap.parse_args()
-    root = "/data/sonic/simbench/agents_open/" + a.model.replace(":", "_")
+    root = "/data/sonic/simbench/agents_open/" + a.model.replace(":", "_") + ("_hint" if a.hints else "")
+    hints = json.load(open(a.hints)) if a.hints else None
     for t in (a.tasks or list(bench.TASKS)):
-        r = run_task(a.model, t, a.attempts, root)
+        r = run_task(a.model, t, a.attempts, root, hints)
         print(t, "ACCEPTED" if r["accepted"] else "escalate", r["best_rate"], r["attempts"], r["seconds"], flush=True)

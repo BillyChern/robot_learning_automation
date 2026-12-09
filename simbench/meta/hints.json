@@ -1,0 +1,252 @@
+{
+ "reach-v3": {
+  "route": "open",
+  "why": "Single free-space move with no contact.",
+  "hint": "Object 1 is a puck you ignore; the goal obs[36:39] is a point in the air. Move the hand (obs[0:3]) straight to the goal with action xyz = clip(10*(goal - hand), -1, 1) every step, gripper value anything. Success when the fingertips (about 0.045 m below obs[0:3]) are within 0.05 m of the goal, so aiming obs[0:3] at the goal plus 0.02 m in z is safe. Mistake to avoid: reading the goal only once from a stale first observation or using a gain so small the hand never arrives in 500 steps."
+ },
+ "push-v3": {
+  "route": "open",
+  "why": "Puck to a table goal; grasp-and-carry is easier than pushing.",
+  "hint": "Object 1 (obs[4:7]) is a puck on the table; the goal is a point on the table (z about 0.02). Easiest: grasp and slide it. Phases: hand to puck + 0.12 m z with gripper open (-1); descend to the puck (hand z will stop at about 0.05, the lower limit, that is fine); close (+1) for about 15 steps; raise hand to z 0.05-0.06; move hand xy to the goal xy, keep closed. Success when the puck is within 0.05 m of the goal. Mistake: waiting for hand z to reach 0.02 (it never goes below 0.05) so the phase never ends; use step counts or 0.01 tolerances."
+ },
+ "pick-place-v3": {
+  "route": "open",
+  "why": "Standard grasp, lift and carry to a 3D goal.",
+  "hint": "Object 1 (obs[4:7]) is a puck at z 0.02; the goal is a point in the air (z up to 0.3). Phases: hand above puck (+0.12 m z) gripper open (-1); descend onto the puck (hand stops near z 0.05); close (+1) for 15 steps; keep closing in all later phases; lift to z 0.2; move the hand to the goal. The puck hangs about 0.03 m below obs[0:3] and success needs puck within 0.07 m of goal, so aiming the hand at the goal is enough. Mistake: opening the gripper at the goal or moving sideways before the fingers have closed."
+ },
+ "door-open-v3": {
+  "route": "open",
+  "why": "Hook the handle and swing the door toward the robot.",
+  "hint": "Object 1 (obs[4:7]) is the door handle (about z 0.15); the goal is where the handle should end up, far to -x and -y. Success when handle x is within 0.08 of goal x. Phases with gripper open (-1): hand to handle + 0.12 m z; descend to exactly the handle position; then simply drive the hand toward the goal point (goal y minus 0.02) for about 150 steps; the hand drags the handle along the arc. Mistake: approaching at handle height from the side and knocking the door, or lifting the hand during the pull."
+ },
+ "drawer-open-v3": {
+  "route": "open",
+  "why": "Pull the handle along -y.",
+  "hint": "Object 1 (obs[4:7]) is the drawer handle (z about 0.09); the goal is the handle position when the drawer is open (same x and z, y about 0.19 m smaller). Phases: hand to handle + 0.10 m z (gripper open or closed, either works); descend to handle z - 0.01; then move the hand in -y to the goal y keeping x and z fixed. Success when the handle is within 0.03 m of the goal. Mistake: descending onto the handle from too far in +y or pulling before the hand is down at handle height."
+ },
+ "drawer-close-v3": {
+  "route": "open",
+  "why": "Push the open drawer along +y.",
+  "hint": "Object 1 (obs[4:7]) is a point on the open drawer (y about 0.58, z 0.14); the goal is the closed position (y about 0.74). Phases with gripper open: hand to object + (0, -0.06, +0.10); descend to object + (0, -0.06, 0) so the hand is in front of the drawer face; then push in +y to goal y + 0.05 keeping x and z. Success when the object is within about 0.055 m of the goal. Mistake: descending directly onto the drawer top (hand lands on it) instead of in front of it."
+ },
+ "button-press-topdown-v3": {
+  "route": "open",
+  "why": "Go high, align over the button, press down.",
+  "hint": "Object 1 (obs[4:7]) is the button top, z about 0.31; the goal z (about 0.215) is how far it must be pressed. Close the gripper (+1) the whole time. Phases: first raise the hand to z 0.35 at its current xy; then move xy over the button (keep z 0.35); then descend toward z = goal z - 0.08. Success when button z is within 0.024 of goal z. Mistake: moving horizontally at the start height 0.2: the hand hits the button housing and gets stuck short of the button."
+ },
+ "peg-insert-side-v3": {
+  "route": "open",
+  "why": "Grasp, lift, align with hole, slide in along -x.",
+  "hint": "Object 1 (obs[4:7]) is the grasp point of a peg lying along x; its head is 0.13 m toward -x. The goal is the hole target in the wall, about z 0.13. Phases: open, hand to peg + 0.12 z; descend (hand stops near z 0.05); close 15 steps; lift to z 0.25; move to (goal x + 0.25, goal y, goal z + 0.03); then slide in -x to (goal x + 0.12, goal y, goal z + 0.03). Keep closed throughout. Success when the peg head is within 0.07 (y and z weighted double) of the goal. Mistake: lowering before y is aligned, hitting the wall."
+ },
+ "window-open-v3": {
+  "route": "open",
+  "why": "Push the handle along +x.",
+  "hint": "Object 1 (obs[4:7]) is the window handle (z about 0.16); the goal is the handle end position, about 0.24 m in +x. Only x matters (within 0.05). Gripper open. Phases: hand to handle + (-0.04, -0.05, 0); move to handle + (-0.04, 0, 0); then push the hand in +x to handle start x + 0.25 at the same y and z. Mistake: placing the hand on the +x side of the handle (then you push the wrong way) or approaching in y at the wrong height."
+ },
+ "window-close-v3": {
+  "route": "open",
+  "why": "Push the handle along -x.",
+  "hint": "Object 1 (obs[4:7]) is the window handle; the goal x is the closed position, about 0.2 m in -x. Only x matters (within 0.05). The very first observation can show a stale handle position: read the handle after 5 steps. Gripper open. Phases: hand to handle + (+0.04, -0.05, 0); move to handle + (+0.04, 0, 0); then push in -x to handle x - 0.25 at the same y and z. Mistake: using the handle position from the reset observation (it jumps about 0.2 m after the first step)."
+ },
+ "assembly-v3": {
+  "route": "open",
+  "why": "Grasp nut handle, carry it over the peg with a 0.13 m offset, release.",
+  "hint": "Object 1 (obs[4:7]) is the handle of the nut; the ring centre is 0.13 m toward -x from it. The goal is the peg top (z 0.1). Success when the ring centre is within 0.02 m of the peg in xy and below z 0.1. Phases: open, hand to handle + 0.12 z; descend (hand stops near z 0.05); close 15 steps; lift to z 0.25; move hand to (goal x + 0.13, goal y, 0.25); descend to goal z + 0.05 hand height; open the gripper so the nut drops. Mistake: putting the hand (not the ring centre) over the peg."
+ },
+ "basketball-v3": {
+  "route": "open",
+  "why": "Grasp ball, lift high, move over hoop, lower slightly.",
+  "hint": "Object 1 (obs[4:7]) is the ball (z 0.03); the goal is the hoop (z 0.25); success needs the ball within about 0.08 of (hoop x, hoop y, 0.3) with z error counted double. Phases: open, hand to ball + 0.12 z; descend (hand stops near z 0.05); close 15 steps; lift straight up to z 0.35; move xy over the hoop at z 0.35; then go to (hoop x, hoop y, 0.33) and stay closed. Mistake: moving toward the hoop before reaching z 0.35, so the ball hits the backboard or rim."
+ },
+ "bin-picking-v3": {
+  "route": "open",
+  "why": "Grasp, lift over the bin wall, lower and release into the other bin.",
+  "hint": "Object 1 (obs[4:7]) is a puck in the left bin; the goal is the centre of the right bin at z 0 (fixed near x 0.12, y 0.7). Success when the puck is within 0.05 of the goal, so it must be dropped inside. Phases: open, hand to puck + 0.12 z; descend to puck z - 0.01 (hand stops near 0.05); close 15 steps; lift to z 0.25; move to goal xy at z 0.25; descend to z 0.10; open (-1) and wait. Mistake: never releasing (puck stays at z 0.09 and fails) or moving sideways before lifting above the bin walls."
+ },
+ "box-close-v3": {
+  "route": "open",
+  "why": "Grasp lid handle, lift, place on box.",
+  "hint": "Object 1 (obs[4:7]) is the lid handle (after the first steps it is at z about 0.02; the reset observation can show a stale z, so re-read after 5 steps); the goal is the box top (z 0.133). Success when the lid is within 0.08 m of the goal. Phases: open, hand to lid + 0.12 z; descend (hand stops near 0.05); close 15 steps; lift to z 0.25; move xy over the goal at z 0.25; lower the hand to goal z + 0.05. Mistake: moving toward the box at low height and knocking it."
+ },
+ "button-press-topdown-wall-v3": {
+  "route": "open",
+  "why": "Same as top-down button: go high first, then press.",
+  "hint": "Object 1 (obs[4:7]) is the button top (z about 0.31); a low wall stands between the start and the button. Goal z (about 0.215) is the pressed height. Gripper closed (+1). Phases: raise the hand to z 0.35 at its current xy; move xy over the button at z 0.35 (this clears the wall); descend toward goal z - 0.08. Success when button z is within 0.024 of goal z. Mistake: moving horizontally at the start height, the hand hits the wall or the button housing."
+ },
+ "button-press-v3": {
+  "route": "open",
+  "why": "Push the horizontal button along +y.",
+  "hint": "Object 1 (obs[4:7]) is the button face, pointing at the robot; the goal is the same point about 0.09 m further in +y. Only y matters (within 0.02). Gripper closed (+1). Phases: hand to button + (0, -0.10, 0) (same x and z as the button); then push to (button x, goal y + 0.03, button z). Mistake: approaching from above or at the wrong height so the fingers miss the button, or stopping at goal y exactly (friction leaves it short)."
+ },
+ "button-press-wall-v3": {
+  "route": "open",
+  "why": "Go over the wall first, then press along +y.",
+  "hint": "Object 1 (obs[4:7]) is the button face; a wall stands in front of it. Goal y is about 0.09 m deeper; only y matters (within 0.03). Gripper closed. Phases: hand to (button x, 0.45, 0.30); then (button x, button y - 0.04, 0.30) to pass over the wall; then descend to button + (0, -0.04, 0); then push to (button x, goal y + 0.03, button z). Mistake: going straight in at button height, the wall stops the hand for some placements."
+ },
+ "coffee-button-v3": {
+  "route": "open",
+  "why": "Push the machine button along +y.",
+  "hint": "Object 1 (obs[4:7]) is the coffee machine button (z about 0.3); the goal is the same point 0.03 m further in +y. Only y matters (within 0.02). Gripper closed (+1). Phases: hand to button + (0, -0.10, 0); then push to (button x, goal y + 0.03, button z). Mistake: overshooting in z or x so the fingers hit the machine body instead of the button, or moving the hand from below the button height."
+ },
+ "coffee-pull-v3": {
+  "route": "open",
+  "why": "Grasp the mug and carry it to the goal.",
+  "hint": "Object 1 (obs[4:7]) is the mug base (z about 0) under the machine; the goal is a table point closer to the robot. Success when the mug is within 0.07 m of the goal. Phases: open, hand to mug + 0.12 z; descend to mug z + 0.03 (hand stops at the 0.05 limit); close 15 steps; raise hand to z 0.05-0.08; move to goal xy with hand z goal + 0.03; stay closed. Mistake: lifting the mug high under the machine (it hits the spout) or pushing it over by approaching from the side at low height."
+ },
+ "coffee-push-v3": {
+  "route": "open",
+  "why": "Grasp the mug and slide it under the machine.",
+  "hint": "Object 1 (obs[4:7]) is the mug base (z about 0); the goal is the spot under the machine (larger y). Success when the mug is within 0.07 m of the goal. Phases: open, hand to mug + 0.12 z; descend to mug z + 0.03 (hand stops near 0.05); close 15 steps; keep hand z 0.05-0.08; move to goal xy; stay closed. Mistake: lifting high before moving in +y, the mug hits the machine; or pushing with an open hand and tipping the mug."
+ },
+ "dial-turn-v3": {
+  "route": "open",
+  "why": "Sweep the dial nub with a closed gripper.",
+  "hint": "Object 1 (obs[4:7]) is a point on the dial rim (radius 0.05, -y side of centre); the goal is where that point should end. Close the gripper (+1) from the start: an open gripper straddles the nub and nothing turns. Phases: hand to rim + (-0.04, 0.01, 0.2); descend to hand z 0.08-0.10 at rim + (-0.04, 0.01); then sweep the hand to rim_start + (0.10, 0.06) at the same z (rim_start = rim position read at the start). Success when the rim point is within 0.07 of the goal. Mistake: hand too low (z 0.05) or too high (z 0.12)."
+ },
+ "disassemble-v3": {
+  "route": "open",
+  "why": "Grasp the nut handle and lift straight up.",
+  "hint": "Object 1 (obs[4:7]) is the handle of a nut sitting on a peg; the goal z (0.175) is the height it must exceed. Success when object 1 z is above goal z. Phases: open, hand to handle + 0.12 z; descend (hand stops near z 0.05); close 15 steps; lift straight up to z 0.30 without moving x or y. Mistake: moving sideways while lifting, which jams the ring on the peg, or lifting before the fingers are closed."
+ },
+ "door-close-v3": {
+  "route": "open",
+  "why": "Swing the open door shut by pushing its face.",
+  "hint": "Object 1 (obs[4:7]) is the handle of an open door; the goal is the handle position when closed (positive x). The hand starts far left (x -0.5). Success when the handle is within 0.08 of the goal. Gripper open. Phases: move hand to goal + (0.10, -0.15, 0) (passes in front of the door and swings it); then move hand to the goal itself and hold. Mistake: going directly to the handle from behind the door, which pushes it further open."
+ },
+ "door-lock-v3": {
+  "route": "large",
+  "why": "Pressing the lock lever down needs a precise offset.",
+  "hint": "Object 1 (obs[4:7]) is the top of the lock lever (z about 0.22); the goal z (about 0.11) is the locked height; only z matters (within 0.02). Close the gripper (+1). Read the lock position after 5 steps. Phases: hand to lock + (-0.02, -0.03, +0.10); then move straight down to (lock x - 0.02, lock y - 0.03, z 0.05) and hold. Mistake: centring the hand exactly over the lock (offset 0 in x): the fingers slip off and the lever stops near z 0.14."
+ },
+ "door-unlock-v3": {
+  "route": "open",
+  "why": "Push the lock lever along +x.",
+  "hint": "Object 1 (obs[4:7]) is the lock lever (z about 0.12); the goal is about 0.11 m in +x; only x matters (within 0.02). Gripper open. Phases: hand to lock + (-0.05, -0.02, 0); then push to lock_start + (0.12, -0.02, 0), where lock_start is the position read at the beginning. Mistake: approaching from above and landing on the door, or starting on the +x side of the lever."
+ },
+ "hand-insert-v3": {
+  "route": "open",
+  "why": "Grasp the block and carry it into the hole.",
+  "hint": "Object 1 (obs[4:7]) is a block on the table; the goal is inside a hole (z -0.02). Success when the block is within 0.05 m of the goal. Phases: open, hand to block + 0.12 z; descend (hand stops near 0.05); close 15 steps; lift to z 0.10; move xy to the goal; descend toward the goal and stay closed. Mistake: waiting for the hand to reach goal z (impossible, hand floor is 0.05); move by step counts or loose tolerances."
+ },
+ "faucet-open-v3": {
+  "route": "open",
+  "why": "Push the handle around its arc toward +x.",
+  "hint": "Object 1 (obs[4:7]) is the faucet handle end (z 0.11); it rotates around the faucet base; the goal is where the handle end must go (+x side, about 0.175 m from the base). Gripper open. Phases: hand to handle + (-0.05, 0, 0.12); descend to handle + (-0.05, 0, 0); then drive the hand to goal + (0, 0, -0.01) for about 100 steps (it pushes the handle round). Success within 0.07. Mistake: pushing only in +x; the handle swings in y too, so aim at the goal point itself."
+ },
+ "faucet-close-v3": {
+  "route": "open",
+  "why": "Push the handle around its arc toward -x.",
+  "hint": "Object 1 (obs[4:7]) is the faucet handle end (z 0.11); the goal is the closed position on the -x side of the base. Gripper open. Phases: hand to handle + (+0.05, 0, 0.12); descend to handle + (+0.05, 0, 0); then drive the hand to goal + (0, 0, -0.01) for about 100 steps. Success within 0.07. Mistake: starting on the -x side of the handle (then you push it the wrong way) or approaching at handle height and knocking it."
+ },
+ "hammer-v3": {
+  "route": "open",
+  "why": "Grasp hammer, align head with nail, strike along +y.",
+  "hint": "Object 1 (obs[4:7]) is the hammer handle centre on the table; the head is 0.16 m toward +x. Object 2 (obs[11:14]) is the nail head (z 0.11) in a box; goal is 0.1 m deeper in +y. Success when the nail is driven in. Phases: open, hand to hammer + 0.12 z; descend (stops near 0.05); close 15 steps; lift to z 0.12; move to (nail x - 0.16, nail y - 0.15, 0.12); then push to (nail x - 0.16, nail y + 0.12, 0.12) for 100 steps. Mistake: putting the hand, not the head, at the nail x."
+ },
+ "handle-press-side-v3": {
+  "route": "open",
+  "why": "Press the side handle down.",
+  "hint": "Object 1 (obs[4:7]) is the handle end (z about 0.17); the goal z (about 0.075) is the pressed height; only z matters (within 0.02). Gripper open or closed. Phases: hand to handle + (0, 0, 0.05); then drive the hand to goal - (0, 0, 0.05) (hand floor is 0.05, so it just pushes down). Mistake: approaching at handle height from the side and pushing it sideways instead of down."
+ },
+ "handle-press-v3": {
+  "route": "open",
+  "why": "Press the handle down from above.",
+  "hint": "Object 1 (obs[4:7]) is the handle end (z about 0.17); the goal z (about 0.075) is the pressed height; only z matters (within 0.02). Close the gripper (+1). Phases: hand to handle + (0, -0.02, 0.05); then drive to goal + (0, -0.02, -0.05). Mistake: placing the hand too far in +y, onto the housing behind the handle, so it cannot descend."
+ },
+ "handle-pull-side-v3": {
+  "route": "large",
+  "why": "Lifting the handle needs a hooked grasp; pressing it is easy by accident.",
+  "hint": "Object 1 (obs[4:7]) is the handle (z about 0.05, near its lowest); goal z is about 0.17. Success when the handle is within 0.08 of the goal. The handle is a horizontal bar; the fingers open along y. Phases: approach at handle height from the free side (not from above), get the fingertips under the bar, close (+1), then lift slowly to z 0.25 keeping xy. Mistake: descending onto the handle from above, which only presses it down further."
+ },
+ "handle-pull-v3": {
+  "route": "large",
+  "why": "Lifting the handle needs a hooked grasp; pressing it is easy by accident.",
+  "hint": "Object 1 (obs[4:7]) is the right end of a horizontal handle bar (z about 0.065, its lowest); the goal z (about 0.17) is the raised height; only z matters (within 0.05). The bar runs along x through the goal x. Phases: come in from -y (start at object + (0, -0.12, -0.02)) with a closed gripper so the fingers slide under the bar, then lift to z 0.25 keeping xy. Mistake: descending onto the bar from above: the hand presses it down and it springs back when you lift."
+ },
+ "lever-pull-v3": {
+  "route": "open",
+  "why": "Get under the lever end and lift it up and back.",
+  "hint": "Object 1 (obs[4:7]) is the lever tip (z 0.25); the goal is the tip position when raised (0.2 higher and 0.2 further in +y). Gripper open. Phases: hand to tip + (0, -0.10, -0.08) (below and in front); move to tip + (0, 0, -0.08) (under the tip); then drive the hand to goal + (0, 0, -0.05) for about 150 steps; the hand lifts the tip along its arc. Success when the lever angle is near 90 degrees. Mistake: approaching from above and pushing the lever down."
+ },
+ "pick-place-wall-v3": {
+  "route": "open",
+  "why": "Grasp, lift above the wall, carry to goal.",
+  "hint": "Object 1 (obs[4:7]) is a puck; a wall lies between it and the goal (a point in the air behind the wall). Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; lift straight up to z 0.30; move xy to goal at z 0.30; descend to goal + 0.02 z; stay closed. Success when puck within 0.07 of goal. Mistake: moving toward the goal before reaching z 0.30, the puck hits the wall and is knocked out."
+ },
+ "pick-out-of-hole-v3": {
+  "route": "open",
+  "why": "Grasp the puck in the hole, lift, carry.",
+  "hint": "Object 1 (obs[4:7]) is a puck sitting in a hole (z 0.02); the goal is a point in the air. Phases: open, hand to puck + 0.12 z; descend (hand stops near 0.05); close 15 steps; lift straight up to z 0.20; move to goal + 0.02 z; stay closed. Success when puck within 0.07 of goal. Mistake: moving sideways before the puck clears the hole, which knocks it loose."
+ },
+ "plate-slide-v3": {
+  "route": "open",
+  "why": "Push the plate along +y into the cabinet.",
+  "hint": "Object 1 (obs[4:7]) is a flat plate on the table; the goal is inside the cabinet (larger y, z 0). Gripper open. Phases: hand to plate + (0, -0.06, 0.10); descend to plate + (0, -0.06, 0.01) (behind the plate, hand stops at z 0.05); then drive the hand to goal + (0, -0.06, 0.025) for about 100 steps. Success when plate within 0.07 of goal. Mistake: descending onto the plate itself or lifting the hand during the push."
+ },
+ "plate-slide-side-v3": {
+  "route": "open",
+  "why": "Push the plate along -x into the cabinet.",
+  "hint": "Object 1 (obs[4:7]) is a plate; the goal is inside a cabinet on the -x side. Gripper open. Phases: hand to plate + (0.06, 0, 0.10); descend to plate + (0.06, 0, 0.01); then drive the hand to goal + (0.06, 0, 0.025) for about 100 steps. Success when plate within 0.07 of goal. Mistake: putting the hand on the -x side of the plate, pushing the wrong way."
+ },
+ "plate-slide-back-v3": {
+  "route": "open",
+  "why": "Drag the plate out by pressing on it.",
+  "hint": "Object 1 (obs[4:7]) is a plate inside the cabinet; the goal is in front (smaller y). Gripper open. Phases: hand to plate + (0, 0, 0.10); descend onto the plate (target plate z, hand stops at 0.05 resting on it); then drive the hand to goal + (0, 0, 0.01) for about 100 steps; friction drags the plate. Success when plate within 0.07 of goal. Mistake: raising the hand during the drag so contact is lost."
+ },
+ "plate-slide-back-side-v3": {
+  "route": "open",
+  "why": "Drag the plate sideways by pressing on it.",
+  "hint": "Object 1 (obs[4:7]) is a plate inside a side cabinet (x about -0.15); the goal is toward +x. Gripper open. Phases: hand to plate + (0, 0, 0.10); descend onto the plate (target plate z, hand stops at 0.05); then drive the hand to goal + (0, 0, 0.01) for about 100 steps; friction drags the plate. Success when plate within 0.07 of goal. Mistake: lifting the hand during the drag."
+ },
+ "peg-unplug-side-v3": {
+  "route": "open",
+  "why": "Grasp the peg end and pull it along +x.",
+  "hint": "Object 1 (obs[4:7]) is the peg end sticking out of the wall hole (z 0.13); the goal is the same point about 0.11 m in +x. Phases: open, hand to peg + 0.10 z; descend to the peg; close (+1) for 15 steps; then drive the hand to the goal keeping closed. Success when peg within 0.07 of goal. Mistake: pulling before the gripper has closed or pulling up instead of along +x."
+ },
+ "soccer-v3": {
+  "route": "open",
+  "why": "Grasp the ball and carry it into the goal.",
+  "hint": "Object 1 (obs[4:7]) is the ball (z 0.03); the goal is in the soccer goal (larger y, z 0). Success when ball within 0.07 of goal with x error tripled. Phases: open, hand to ball + 0.12 z; descend (hand stops near 0.05); close 15 steps; keep hand z about 0.06; move xy to goal; then go to goal + 0.03 z; stay closed. Mistake: kicking the ball with an open hand; it rolls off line and x error is weighted 3x."
+ },
+ "stick-push-v3": {
+  "route": "large",
+  "why": "Tool use: stick must be held level and used to push the thermos.",
+  "hint": "Object 1 (obs[4:7]) is the stick centre (lying along x); object 2 (obs[11:14]) is a point on the thermos at z 0.13; goal is where object 2 must go (about 0.2 m in +x). Success when thermos within 0.12 of goal. Phases: grasp the stick at its centre (open, descend, close 15 steps); lift to hand z about 0.15 so the stick is at thermos height; move so the stick's +x end is just -x of the thermos at its y; push along +x toward goal x keeping y and z. Mistake: grasping off-centre so the stick tilts."
+ },
+ "stick-pull-v3": {
+  "route": "large",
+  "why": "Tool use: insert stick into thermos handle and pull it.",
+  "hint": "Object 1 (obs[4:7]) is the stick centre (lying along x); object 2 (obs[11:14]) is the thermos handle opening (z 0.13); goal is where the thermos should end (+x, -y). Success needs the stick inserted in the handle and the handle within 0.12 of goal. Phases: grasp stick centre (open, descend, close 15 steps); lift to hand z about 0.15; place the stick's +x end (about 0.05 m beyond centre) into the handle; then move the hand so the thermos follows to the goal. Mistake: lowering the stick before it is inside the handle."
+ },
+ "push-wall-v3": {
+  "route": "open",
+  "why": "Grasp, lift over the wall, carry to table goal.",
+  "hint": "Object 1 (obs[4:7]) is a puck; a wall separates it from the table goal (z 0.02). Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; lift to z 0.25; move xy to goal at z 0.25; descend to goal + 0.01 z; stay closed. Success when puck within 0.07 of goal. Mistake: pushing along the table, the wall blocks the puck; or moving before lifting high enough."
+ },
+ "push-back-v3": {
+  "route": "open",
+  "why": "Grasp and drag the puck toward the robot.",
+  "hint": "Object 1 (obs[4:7]) is a puck far from the robot (y about 0.8); the goal is on the table closer (smaller y). Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; keep hand z 0.05; move to goal xy; stay closed. Success when puck within 0.07 of goal. Mistake: trying to push it with the hand from the front (+y side is out of reach for a clean push) or opening early."
+ },
+ "reach-wall-v3": {
+  "route": "open",
+  "why": "Go up over the wall, then to the goal.",
+  "hint": "Object 1 is irrelevant; the goal obs[36:39] is a point behind a wall. Phases: raise the hand to z 0.30 at the current xy; move xy to the goal at z 0.30; then move straight to the goal. Success when the fingertips (0.045 below obs[0:3]) are within 0.05 of the goal. Mistake: going straight at the goal, the wall stops the hand."
+ },
+ "shelf-place-v3": {
+  "route": "open",
+  "why": "Grasp, lift above shelf height, place.",
+  "hint": "Object 1 (obs[4:7]) is a puck on the table; the goal is on the shelf (z about 0.3). Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; lift to z 0.35; move xy to the goal at z 0.35; descend to goal + 0.03 z; stay closed. Success when puck within 0.07 of goal. Mistake: moving horizontally into the shelf at goal height before being above it."
+ },
+ "sweep-into-v3": {
+  "route": "open",
+  "why": "Grasp the puck and carry it over the hole.",
+  "hint": "Object 1 (obs[4:7]) is a puck; the goal is the hole in the table (only xy matters, within 0.05). Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; keep hand z about 0.06; move to goal xy; then hand to goal + 0.02 z; stay closed. Mistake: sweeping with an open hand so the puck slides past the hole."
+ },
+ "sweep-v3": {
+  "route": "open",
+  "why": "Grasp the puck and carry it to the table edge goal.",
+  "hint": "Object 1 (obs[4:7]) is a puck; the goal is at the table edge (x 0.5, z 0.01). Success when puck within 0.05 of the goal. Phases: open, hand to puck + 0.12 z; descend (stops near 0.05); close 15 steps; keep hand z about 0.06; move to goal xy; then hand to goal + 0.03 z; stay closed. Mistake: lifting the puck high at the goal (z error counts) or pushing it off the table past the goal."
+ }
+}
